@@ -16,7 +16,7 @@ export const day26: Day = {
       example: '[[{人生|じんせい}]]は{一度|いちど}しかないから、{後悔|こうかい}しないように{生|い}きたい。',
       exampleKo: '인생은 한 번뿐이니 후회하지 않도록 살고 싶다.',
       readingDistractors: ['にんせい', 'じんしょう', 'ひとせい'],
-      contextExclude: [1263, 1262],
+      contextExclude: [1263, 1262, 1252],
     },
     {
       id: 1252, word: '結婚', ruby: '{結婚|けっこん}', reading: 'けっこん', meaning: '결혼',
@@ -33,6 +33,7 @@ export const day26: Day = {
       example: '{両親|りょうしん}は{私|わたし}が{五歳|ごさい}のときに[[{離婚|りこん}]]した。',
       exampleKo: '부모님은 내가 다섯 살 때 이혼하셨다.',
       readingDistractors: ['りごん', 'はなこん', 'りっこん'],
+      contextExclude: [1252],
     },
     {
       id: 1254, word: '誕生', ruby: '{誕生|たんじょう}', reading: 'たんじょう', meaning: '탄생',
@@ -41,6 +42,7 @@ export const day26: Day = {
       example: '{孫|まご}の[[{誕生|たんじょう}]]を{家族|かぞく}みんなで{喜|よろこ}んだ。',
       exampleKo: '손주의 탄생을 온 가족이 기뻐했다.',
       readingDistractors: ['たんせい', 'だんじょう', 'たんしょう'],
+      contextExclude: [1252],
     },
     {
       id: 1255, word: '育児', ruby: '{育児|いくじ}', reading: 'いくじ', meaning: '육아',
@@ -49,7 +51,7 @@ export const day26: Day = {
       example: '[[{育児|いくじ}]]と{仕事|しごと}を{両立|りょうりつ}するのは{大変|たいへん}だ。',
       exampleKo: '육아와 일을 양립하는 것은 힘들다.',
       readingDistractors: ['いくに', 'そだじ', 'いっじ'],
-      contextExclude: [1257],
+      contextExclude: [1257, 1256],
     },
     {
       id: 1256, word: '家庭', ruby: '{家庭|かてい}', reading: 'かてい', meaning: '가정',
@@ -117,6 +119,7 @@ export const day26: Day = {
       example: 'サッカーに{夢中|むちゅう}だった{高校時代|こうこうじだい}は、{私|わたし}の[[{青春|せいしゅん}]]だった。',
       exampleKo: '축구에 푹 빠져 있던 고등학교 시절은 나의 청춘이었다.',
       readingDistractors: ['あおはる', 'せいしゅう', 'しょうしゅん'],
+      contextExclude: [1251],
     },
     {
       id: 1264, word: '老後', ruby: '{老後|ろうご}', reading: 'ろうご', meaning: '노후',
@@ -141,6 +144,7 @@ export const day26: Day = {
       example: 'この{町|まち}は[[{若者|わかもの}]]が{少|すく}なくなって、{寂|さび}しくなった。',
       exampleKo: '이 마을은 젊은이가 적어져서 쓸쓸해졌다.',
       readingDistractors: ['じゃくしゃ', 'わかしゃ', 'わかもん'],
+      contextExclude: [1265, 1267],
     },
     {
       id: 1267, word: '赤ん坊', ruby: '{赤|あか}ん{坊|ぼう}', reading: 'あかんぼう', meaning: '아기, 갓난아이',
@@ -157,6 +161,7 @@ export const day26: Day = {
       example: '{祖父|そふ}の[[{葬式|そうしき}]]に{親戚|しんせき}が{大勢|おおぜい}{集|あつ}まった。',
       exampleKo: '할아버지 장례식에 친척들이 많이 모였다.',
       readingDistractors: ['そしき', 'ぞうしき', 'そうしょく'],
+      contextExclude: [1269],
     },
     {
       id: 1269, word: '祝い', ruby: '{祝|いわ}い', reading: 'いわい', meaning: '축하, 축하 선물',
@@ -222,8 +227,8 @@ export const day26: Day = {
       id: 1276, word: '恵まれる', ruby: '{恵|めぐ}まれる', reading: 'めぐまれる', meaning: '혜택받다, 복 받다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '〜に恵まれる(~이 주어지다). 天気に恵まれる(날씨 운이 좋다).',
-      example: '{私|わたし}はいい{友達|ともだち}に[[{恵|めぐ}まれる]]ことができて{幸|しあわ}せだ。',
-      exampleKo: '나는 좋은 친구를 만날 수 있어서 행복하다.',
+      example: '{旅行|りょこう}の{日|ひ}は、いい{天気|てんき}に[[{恵|めぐ}まれる]]といいな。',
+      exampleKo: '여행 날에는 날씨 운이 좋으면 좋겠다.',
       readingDistractors: ['けいまれる', 'めくまれる', 'めぐむれる'],
     },
     {
@@ -290,7 +295,7 @@ export const day26: Day = {
       tip: '可愛らしい(사랑스럽다). 한자보다 かわいい로 많이 써요.',
       example: '{生|う}まれたばかりの{孫|まご}は{本当|ほんとう}に[[{可愛|かわい}い]]。',
       exampleKo: '막 태어난 손주는 정말 귀엽다.',
-      readingDistractors: ['かあいい', 'かわいいい', 'かわうい'],
+      readingDistractors: ['かやいい', 'かわいいい', 'かわうい'],
     },
     {
       id: 1285, word: '恋しい', ruby: '{恋|こい}しい', reading: 'こいしい', meaning: '그립다',

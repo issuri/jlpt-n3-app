@@ -49,7 +49,7 @@ export const day24: Day = {
       example: 'この[[{小説|しょうせつ}]]は{去年|きょねん}{映画|えいが}になった。',
       exampleKo: '이 소설은 작년에 영화로 만들어졌다.',
       readingDistractors: ['しょせつ', 'こせつ', 'しょうぜつ'],
-      contextExclude: [1157, 1152],
+      contextExclude: [1157, 1152, 1160],
     },
     {
       id: 1156, word: '詩', ruby: '{詩|し}', reading: 'し', meaning: '시',
@@ -57,8 +57,8 @@ export const day24: Day = {
       tip: '詩人(시인). 詩を書く(시를 쓰다).',
       example: '{春|はる}をテーマにした[[{詩|し}]]を{作|つく}って、{声|こえ}に{出|だ}して{読|よ}んだ。',
       exampleKo: '봄을 주제로 한 시를 지어 소리 내어 읽었다.',
-      readingDistractors: ['じ', 'うた', 'しい'],
-      contextExclude: [1159, 1155],
+      readingDistractors: ['じ', 'しき', 'しい'],
+      contextExclude: [1159, 1155, 1157, 1152],
     },
     {
       id: 1157, word: '物語', ruby: '{物語|ものがたり}', reading: 'ものがたり', meaning: '이야기',
@@ -149,6 +149,7 @@ export const day24: Day = {
       example: '[[{審判|しんぱん}]]が{笛|ふえ}を{吹|ふ}いて、{試合|しあい}が{始|はじ}まった。',
       exampleKo: '심판이 호루라기를 불어서 시합이 시작되었다.',
       readingDistractors: ['しんはん', 'しんばん', 'じんぱん'],
+      contextExclude: [1170],
     },
     {
       id: 1168, word: '得点', ruby: '{得点|とくてん}', reading: 'とくてん', meaning: '득점',
@@ -215,6 +216,7 @@ export const day24: Day = {
       example: '{最後|さいご}まであきらめずに[[{戦|たたか}う]]ことが{大切|たいせつ}だ。',
       exampleKo: '끝까지 포기하지 않고 싸우는 것이 중요하다.',
       readingDistractors: ['せんう', 'たたがう', 'いくさう'],
+      contextExclude: [1174, 1183],
     },
     {
       id: 1176, word: '表す', ruby: '{表|あらわ}す', reading: 'あらわす', meaning: '나타내다, 표현하다',
@@ -228,8 +230,8 @@ export const day24: Day = {
       id: 1177, word: '憧れる', ruby: '{憧|あこが}れる', reading: 'あこがれる', meaning: '동경하다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '〜に憧れる(~을 동경하다). 명사형 憧れ.',
-      example: '{子|こ}どものころからサッカー{選手|せんしゅ}に[[{憧|あこが}れる]]。',
-      exampleKo: '어릴 때부터 축구 선수를 동경한다.',
+      example: '{多|おお}くの{子|こ}どもがサッカー{選手|せんしゅ}に[[{憧|あこが}れる]]。',
+      exampleKo: '많은 아이들이 축구 선수를 동경한다.',
       readingDistractors: ['しょうれる', 'あごがれる', 'あこかれる'],
     },
     {
@@ -263,7 +265,7 @@ export const day24: Day = {
       tip: 'チャンスを逃す(기회를 놓치다). 逃げる(도망치다)와 같은 한자.',
       example: 'こんないいチャンスを[[{逃|のが}す]]わけにはいかない。',
       exampleKo: '이런 좋은 기회를 놓칠 수는 없다.',
-      readingDistractors: ['にがす', 'とうす', 'のかす'],
+      readingDistractors: ['とうす', 'のかす', 'のごす'],
     },
     {
       id: 1182, word: '響く', ruby: '{響|ひび}く', reading: 'ひびく', meaning: '울려 퍼지다',

@@ -33,6 +33,7 @@ export const day8: Day = {
       example: '{給料|きゅうりょう}から[[{税金|ぜいきん}]]が{引|ひ}かれる。',
       exampleKo: '월급에서 세금이 빠져나간다.',
       readingDistractors: ['せいきん', 'ぜいぎん', 'ぜきん'],
+      contextExclude: [365, 364, 355],
     },
     {
       id: 354, word: '現金', ruby: '{現金|げんきん}', reading: 'げんきん', meaning: '현금',
@@ -58,6 +59,7 @@ export const day8: Day = {
       example: '[[{支払|しはら}い]]はカードでもいいですか。',
       exampleKo: '결제는 카드로 해도 되나요?',
       readingDistractors: ['しばらい', 'しはらえ', 'ささばらい'],
+      contextExclude: [367],
     },
     {
       id: 357, word: '合計', ruby: '{合計|ごうけい}', reading: 'ごうけい', meaning: '합계',
@@ -114,6 +116,7 @@ export const day8: Day = {
       example: '{閉店|へいてん}{前|まえ}はお{弁当|べんとう}が[[{半額|はんがく}]]になる。',
       exampleKo: '문 닫기 전에는 도시락이 반값이 된다.',
       readingDistractors: ['はんかく', 'はんがっく', 'はんぎゃく'],
+      contextExclude: [352],
     },
     {
       id: 364, word: '費用', ruby: '{費用|ひよう}', reading: 'ひよう', meaning: '비용',
@@ -130,6 +133,7 @@ export const day8: Day = {
       example: '{友|とも}だちに[[{借金|しゃっきん}]]を{返|かえ}した。',
       exampleKo: '친구에게 빚을 갚았다.',
       readingDistractors: ['しゃくきん', 'かりきん', 'しゃっぎん'],
+      contextExclude: [358, 354],
     },
     {
       id: 366, word: '節約', ruby: '{節約|せつやく}', reading: 'せつやく', meaning: '절약',
@@ -146,6 +150,7 @@ export const day8: Day = {
       example: 'レストランでカレーを[[{注文|ちゅうもん}]]した。',
       exampleKo: '레스토랑에서 카레를 주문했다.',
       readingDistractors: ['ちゅうぶん', 'ちゅもん', 'じゅうもん'],
+      contextExclude: [368],
     },
     {
       id: 368, word: '配達', ruby: '{配達|はいたつ}', reading: 'はいたつ', meaning: '배달',
@@ -254,6 +259,7 @@ export const day8: Day = {
       example: '{郵便局|ゆうびんきょく}で{荷物|にもつ}を[[{受|う}け{取|と}る]]。',
       exampleKo: '우체국에서 짐을 받는다.',
       readingDistractors: ['うけどる', 'じゅしゅる', 'うけとう'],
+      contextExclude: [373],
     },
     {
       id: 381, word: '無くす', ruby: '{無|な}くす', reading: 'なくす', meaning: '잃어버리다, 없애다',

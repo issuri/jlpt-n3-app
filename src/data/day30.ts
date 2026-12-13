@@ -16,7 +16,7 @@ export const day30: Day = {
       example: '{面接|めんせつ}にはきちんとした[[{服装|ふくそう}]]で{行|い}きましょう。',
       exampleKo: '면접에는 단정한 복장으로 갑시다.',
       readingDistractors: ['ふくしょう', 'ふくぞう', 'ぶくそう'],
-      contextExclude: [1465],
+      contextExclude: [1465, 1452, 1456],
     },
     {
       id: 1452, word: '洋服', ruby: '{洋服|ようふく}', reading: 'ようふく', meaning: '양복, 옷',
@@ -42,7 +42,7 @@ export const day30: Day = {
       example: '{外|そと}は{寒|さむ}いので、[[{上着|うわぎ}]]を{着|き}て{出|で}かけた。',
       exampleKo: '밖이 추워서 겉옷을 입고 나갔다.',
       readingDistractors: ['うえぎ', 'じょうちゃく', 'うわき'],
-      contextExclude: [1452],
+      contextExclude: [1452, 1453],
     },
     {
       id: 1455, word: '下着', ruby: '{下着|したぎ}', reading: 'したぎ', meaning: '속옷',
@@ -84,7 +84,7 @@ export const day30: Day = {
       example: '{出|で}かける{前|まえ}に、[[{靴下|くつした}]]に{穴|あな}があいているのに{気|き}づいた。',
       exampleKo: '나가기 전에 양말에 구멍이 난 것을 알아차렸다.',
       readingDistractors: ['くつしも', 'かか', 'くづした'],
-      contextExclude: [1458, 1455],
+      contextExclude: [1458, 1455, 1460, 1454],
     },
     {
       id: 1460, word: '袖', ruby: '{袖|そで}', reading: 'そで', meaning: '소매',
@@ -109,6 +109,7 @@ export const day30: Day = {
       example: '{姉|あね}は{毎朝|まいあさ}、[[{化粧|けしょう}]]に{三十分|さんじゅっぷん}もかける。',
       exampleKo: '언니는 매일 아침 화장에 30분이나 들인다.',
       readingDistractors: ['かしょう', 'けそう', 'けしょ'],
+      contextExclude: [1463],
     },
     {
       id: 1463, word: '髪', ruby: '{髪|かみ}', reading: 'かみ', meaning: '머리카락',
@@ -117,7 +118,7 @@ export const day30: Day = {
       example: '{夏|なつ}になったので、[[{髪|かみ}]]を{短|みじか}く{切|き}った。',
       exampleKo: '여름이 되어서 머리를 짧게 잘랐다.',
       readingDistractors: ['はつ', 'がみ', 'け'],
-      contextExclude: [1470],
+      contextExclude: [1470, 1460],
     },
     {
       id: 1464, word: '髪型', ruby: '{髪型|かみがた}', reading: 'かみがた', meaning: '머리 모양, 헤어스타일',
@@ -135,7 +136,7 @@ export const day30: Day = {
       example: 'パジャマみたいな[[{格好|かっこう}]]で{会社|かいしゃ}に{行|い}くつもり?',
       exampleKo: '잠옷 같은 차림으로 회사에 갈 생각이야?',
       readingDistractors: ['かくこう', 'かっこ', 'かっこお'],
-      contextExclude: [1451],
+      contextExclude: [1451, 1452],
     },
     {
       id: 1466, word: '鏡', ruby: '{鏡|かがみ}', reading: 'かがみ', meaning: '거울',

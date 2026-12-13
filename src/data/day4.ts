@@ -16,7 +16,7 @@ export const day4: Day = {
       example: 'この{部屋|へや}は[[{家賃|やちん}]]が{高|たか}すぎる。',
       exampleKo: '이 방은 월세가 너무 비싸다.',
       readingDistractors: ['かちん', 'いえちん', 'やぢん'],
-      contextExclude: [160, 163],
+      contextExclude: [160, 163, 165],
     },
     {
       id: 152, word: '引っ越し', ruby: '{引|ひ}っ{越|こ}し', reading: 'ひっこし', meaning: '이사',
@@ -34,7 +34,7 @@ export const day4: Day = {
       example: '{新|あたら}しい{部屋|へや}に{合|あ}う[[{家具|かぐ}]]を{買|か}った。',
       exampleKo: '새 방에 어울리는 가구를 샀다.',
       readingDistractors: ['いえぐ', 'かく', 'けぐ'],
-      contextExclude: [165, 166],
+      contextExclude: [165, 166, 161],
     },
     {
       id: 154, word: '台所', ruby: '{台所|だいどころ}', reading: 'だいどころ', meaning: '부엌',
@@ -84,6 +84,7 @@ export const day4: Day = {
       example: '{一人暮|ひとりぐ}らしの[[{生活|せいかつ}]]にもう{慣|な}れた。',
       exampleKo: '혼자 사는 생활에 이제 익숙해졌다.',
       readingDistractors: ['しょうかつ', 'せいがつ', 'せいかち'],
+      contextExclude: [155],
     },
     {
       id: 160, word: '料金', ruby: '{料金|りょうきん}', reading: 'りょうきん', meaning: '요금',
@@ -117,15 +118,16 @@ export const day4: Day = {
       example: 'この{部屋|へや}は[[{天井|てんじょう}]]が{高|たか}くて{広|ひろ}く{見|み}える。',
       exampleKo: '이 방은 천장이 높아서 넓어 보인다.',
       readingDistractors: ['てんせい', 'てんじょ', 'てんい'],
+      contextExclude: [164],
     },
     {
       id: 164, word: '屋根', ruby: '{屋根|やね}', reading: 'やね', meaning: '지붕',
       pos: '명사', posGroup: 'noun',
       tip: '屋上(おくじょう)는 "옥상". 屋를 や로 읽어요.',
-      example: '[[{屋根|やね}]]の{上|うえ}に{猫|ねこ}がいる。',
-      exampleKo: '지붕 위에 고양이가 있다.',
+      example: '{冬|ふゆ}は[[{屋根|やね}]]に{積|つ}もった{雪|ゆき}を{下|お}ろす。',
+      exampleKo: '겨울에는 지붕에 쌓인 눈을 치운다.',
       readingDistractors: ['おくね', 'やこん', 'やな'],
-      contextExclude: [165],
+      contextExclude: [165, 162, 166, 153, 163],
     },
     {
       id: 165, word: '棚', ruby: '{棚|たな}', reading: 'たな', meaning: '선반',
@@ -133,7 +135,7 @@ export const day4: Day = {
       tip: '本棚(ほんだな, 책장)에서는 だな로 탁음이 돼요.',
       example: '{本|ほん}を[[{棚|たな}]]に{並|なら}べた。',
       exampleKo: '책을 선반에 나란히 꽂았다.',
-      readingDistractors: ['ほう', 'だな', 'たん'],
+      readingDistractors: ['ほう', 'たま', 'たん'],
       contextExclude: [162],
     },
     {
@@ -143,6 +145,7 @@ export const day4: Day = {
       example: '{寝|ね}る{前|まえ}に[[{布団|ふとん}]]を{敷|し}く。',
       exampleKo: '자기 전에 이불을 깐다.',
       readingDistractors: ['ぬのだん', 'ふだん', 'ぶとん'],
+      contextExclude: [162],
     },
     {
       id: 167, word: '食器', ruby: '{食器|しょっき}', reading: 'しょっき', meaning: '식기, 그릇',
@@ -151,7 +154,7 @@ export const day4: Day = {
       example: '{食事|しょくじ}の{後|あと}、[[{食器|しょっき}]]を{洗|あら}う。',
       exampleKo: '식사 후에 그릇을 씻는다.',
       readingDistractors: ['しょくき', 'しょっぎ', 'たべき'],
-      contextExclude: [168],
+      contextExclude: [168, 162],
     },
     {
       id: 168, word: '材料', ruby: '{材料|ざいりょう}', reading: 'ざいりょう', meaning: '재료',
@@ -314,7 +317,7 @@ export const day4: Day = {
       example: 'このパンは{古|ふる}くて[[{硬|かた}い]]。',
       exampleKo: '이 빵은 오래되어서 딱딱하다.',
       contextDistractors: [87, 336, 34],
-      readingDistractors: ['こうい', 'かだい', 'かたし'],
+      readingDistractors: ['こうい', 'かだい', 'かたいい'],
       contextExclude: [183, 187],
     },
     {
@@ -350,7 +353,7 @@ export const day4: Day = {
       tip: '大丈夫(だいじょうぶ)의 丈夫. 体が丈夫だ = 몸이 튼튼하다.',
       example: 'この{椅子|いす}は[[{丈夫|じょうぶ}]]で{長|なが}く{使|つか}える。',
       exampleKo: '이 의자는 튼튼해서 오래 쓸 수 있다.',
-      readingDistractors: ['じょうふ', 'たけお', 'じょぶ'],
+      readingDistractors: ['じょうぷ', 'たけお', 'じょぶ'],
     },
     {
       id: 191, word: '邪魔', ruby: '{邪魔|じゃま}', reading: 'じゃま', meaning: '방해됨, 거치적거림',

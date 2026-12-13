@@ -15,7 +15,7 @@ export const day23: Day = {
       tip: '数を数える(수를 세다). 数学(すうがく)의 数.',
       example: '{今年|ことし}の{祭|まつ}りは、{参加者|さんかしゃ}の[[{数|かず}]]が{去年|きょねん}の{倍|ばい}になった。',
       exampleKo: '올해 축제는 참가자 수가 작년의 두 배가 되었다.',
-      readingDistractors: ['すう', 'かじ', 'がず'],
+      readingDistractors: ['かぞ', 'かじ', 'がず'],
     },
     {
       id: 1102, word: '半分', ruby: '{半分|はんぶん}', reading: 'はんぶん', meaning: '절반',
@@ -49,7 +49,7 @@ export const day23: Day = {
       example: '{先生|せんせい}、この[[{部分|ぶぶん}]]の{意味|いみ}がよく{分|わ}かりません。',
       exampleKo: '선생님, 이 부분의 의미를 잘 모르겠어요.',
       readingDistractors: ['ぶふん', 'ぶっぷん', 'べぶん'],
-      contextExclude: [1114],
+      contextExclude: [1114, 1113, 1108],
     },
     {
       id: 1106, word: '大部分', ruby: '{大部分|だいぶぶん}', reading: 'だいぶぶん', meaning: '대부분',
@@ -58,7 +58,7 @@ export const day23: Day = {
       example: 'クラスの[[{大部分|だいぶぶん}]]が{先生|せんせい}の{意見|いけん}に{賛成|さんせい}した。',
       exampleKo: '반의 대부분이 선생님 의견에 찬성했다.',
       readingDistractors: ['たいぶぶん', 'おおぶぶん', 'だいぶふん'],
-      contextExclude: [1102],
+      contextExclude: [1102, 1104],
     },
     {
       id: 1107, word: '平均', ruby: '{平均|へいきん}', reading: 'へいきん', meaning: '평균',
@@ -74,7 +74,7 @@ export const day23: Day = {
       tip: '形をしている(모양을 하고 있다). 形는 けい·ぎょう로도 읽어요.',
       example: 'あの{雲|くも}は{魚|さかな}のような[[{形|かたち}]]をしている。',
       exampleKo: '저 구름은 물고기 같은 모양을 하고 있다.',
-      readingDistractors: ['けい', 'かだち', 'かたい'],
+      readingDistractors: ['かたら', 'かだち', 'かたい'],
     },
     {
       id: 1109, word: '大きさ', ruby: '{大|おお}きさ', reading: 'おおきさ', meaning: '크기',
@@ -148,6 +148,7 @@ export const day23: Day = {
       example: 'よく{混|ま}ぜないと、コップの[[{底|そこ}]]に{砂糖|さとう}が{残|のこ}る。',
       exampleKo: '잘 섞지 않으면 컵 바닥에 설탕이 남는다.',
       readingDistractors: ['てい', 'そご', 'しも'],
+      contextExclude: [1116],
     },
     {
       id: 1118, word: '端', ruby: '{端|はし}', reading: 'はし', meaning: '끝, 가장자리',

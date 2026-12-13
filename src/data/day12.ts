@@ -16,6 +16,7 @@ export const day12: Day = {
       example: '{健康|けんこう}のために、バランスのいい[[{食事|しょくじ}]]を{心|こころ}がけている。',
       exampleKo: '건강을 위해 균형 잡힌 식사를 하려고 신경 쓰고 있다.',
       readingDistractors: ['しょくし', 'しょくごと', 'たべごと'],
+      contextExclude: [565],
     },
     {
       id: 552, word: '外食', ruby: '{外食|がいしょく}', reading: 'がいしょく', meaning: '외식',
@@ -127,6 +128,7 @@ export const day12: Day = {
       example: '{牛乳|ぎゅうにゅう}は[[{冷蔵庫|れいぞうこ}]]に{入|い}れておいてね。',
       exampleKo: '우유는 냉장고에 넣어 둬.',
       readingDistractors: ['れいそうこ', 'れいぞこ', 'れいどうこ'],
+      contextExclude: [561],
     },
     {
       id: 565, word: '弁当', ruby: '{弁当|べんとう}', reading: 'べんとう', meaning: '도시락',
@@ -135,7 +137,7 @@ export const day12: Day = {
       example: '{毎朝|まいあさ}、{子|こ}どもの[[{弁当|べんとう}]]を{作|つく}っている。',
       exampleKo: '매일 아침 아이 도시락을 싸고 있다.',
       readingDistractors: ['べんと', 'べんどう', 'へんとう'],
-      contextExclude: [551],
+      contextExclude: [551, 566],
     },
     {
       id: 566, word: '好物', ruby: '{好物|こうぶつ}', reading: 'こうぶつ', meaning: '좋아하는 음식',
@@ -152,7 +154,7 @@ export const day12: Day = {
       example: '{風邪|かぜ}をひいて、まったく[[{食欲|しょくよく}]]がない。',
       exampleKo: '감기에 걸려서 전혀 입맛이 없다.',
       readingDistractors: ['しょっよく', 'しょくやく', 'たべよく'],
-      contextExclude: [553],
+      contextExclude: [553, 554, 555],
     },
     {
       id: 568, word: '残り', ruby: '{残|のこ}り', reading: 'のこり', meaning: '나머지, 남은 것',
@@ -199,9 +201,10 @@ export const day12: Day = {
       id: 573, word: '茹でる', ruby: '{茹|ゆ}でる', reading: 'ゆでる', meaning: '삶다, 데치다',
       pos: '동사 / 타동사', posGroup: 'verb',
       tip: '끓는 물에 넣어 익히는 것. ゆで卵(삶은 달걀).',
-      example: '{卵|たまご}を{十分|じっぷん}[[{茹|ゆ}でる]]と、{固|かた}いゆで{卵|たまご}ができる。',
+      example: '{卵|たまご}を{十分間|じっぷんかん}[[{茹|ゆ}でる]]と、{固|かた}いゆで{卵|たまご}ができる。',
       exampleKo: '달걀을 10분 삶으면 단단한 삶은 달걀이 된다.',
-      readingDistractors: ['うでる', 'ゆてる', 'にでる'],
+      readingDistractors: ['ゆじる', 'ゆてる', 'にでる'],
+      contextExclude: [572],
     },
     {
       id: 574, word: '刻む', ruby: '{刻|きざ}む', reading: 'きざむ', meaning: '잘게 썰다, 새기다',
@@ -225,7 +228,7 @@ export const day12: Day = {
       tip: '冷めたものを다시 따뜻하게. 자동사는 温まる.',
       example: '{冷|さ}めたスープを{電子|でんし}レンジで[[{温|あたた}める]]。',
       exampleKo: '식은 수프를 전자레인지로 데운다.',
-      readingDistractors: ['あっためる', 'おんめる', 'あたたまる'],
+      readingDistractors: ['おだためる', 'おんめる', 'あたたまる'],
     },
     {
       id: 577, word: '剥く', ruby: '{剥|む}く', reading: 'むく', meaning: '(껍질을) 벗기다, 깎다',
@@ -283,7 +286,7 @@ export const day12: Day = {
       tip: 'ご飯を盛る(밥을 담다). 大盛り(곱빼기).',
       example: 'ご{飯|はん}を{茶碗|ちゃわん}に[[{盛|も}る]]。',
       exampleKo: '밥을 밥공기에 담는다.',
-      readingDistractors: ['せいる', 'もろ', 'さかる'],
+      readingDistractors: ['せいる', 'もろ', 'もうる'],
     },
     // ── い형용사 ──────────────────────────────────────────
     {

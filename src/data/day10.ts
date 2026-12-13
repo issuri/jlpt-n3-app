@@ -13,10 +13,10 @@ export const day10: Day = {
       id: 451, word: '政治', ruby: '{政治|せいじ}', reading: 'せいじ', meaning: '정치',
       pos: '명사', posGroup: 'noun',
       tip: '政治家(せいじか, 정치가). 治를 じ로 읽어요.',
-      example: '{若|わか}い{人|ひと}ももっと[[{政治|せいじ}]]に{関心|かんしん}を{持|も}つべきだ。',
-      exampleKo: '젊은 사람들도 정치에 더 관심을 가져야 한다.',
+      example: '{将来|しょうらい}は[[{政治|せいじ}]]{家|か}になって、{国|くに}のために{働|はたら}きたい。',
+      exampleKo: '장래에 정치가가 되어 나라를 위해 일하고 싶다.',
       readingDistractors: ['しょうじ', 'せいち', 'せいし'],
-      contextExclude: [452, 453, 467],
+      contextExclude: [452, 453, 467, 454],
     },
     {
       id: 452, word: '経済', ruby: '{経済|けいざい}', reading: 'けいざい', meaning: '경제',
@@ -25,7 +25,7 @@ export const day10: Day = {
       example: '{円安|えんやす}は{日本|にほん}の[[{経済|けいざい}]]に{大|おお}きな{影響|えいきょう}を{与|あた}える。',
       exampleKo: '엔저는 일본 경제에 큰 영향을 준다.',
       readingDistractors: ['けいさい', 'けいざ', 'きょうざい'],
-      contextExclude: [451, 467],
+      contextExclude: [451, 467, 466],
     },
     {
       id: 453, word: '選挙', ruby: '{選挙|せんきょ}', reading: 'せんきょ', meaning: '선거',
@@ -59,6 +59,7 @@ export const day10: Day = {
       example: '{警察|けいさつ}はまだ[[{犯人|はんにん}]]を{探|さが}している。',
       exampleKo: '경찰은 아직 범인을 찾고 있다.',
       readingDistractors: ['ほんにん', 'はんじん', 'ぱんにん'],
+      contextExclude: [458],
     },
     {
       id: 457, word: '記事', ruby: '{記事|きじ}', reading: 'きじ', meaning: '기사',
@@ -85,6 +86,7 @@ export const day10: Day = {
       example: 'この{町|まち}の[[{人口|じんこう}]]は{年々|ねんねん}{減|へ}っている。',
       exampleKo: '이 동네의 인구는 해마다 줄고 있다.',
       readingDistractors: ['にんこう', 'じんく', 'ひとくち'],
+      contextExclude: [455],
     },
     {
       id: 460, word: '世代', ruby: '{世代|せだい}', reading: 'せだい', meaning: '세대',
@@ -93,7 +95,7 @@ export const day10: Day = {
       example: '[[{世代|せだい}]]によって{考|かんが}え{方|かた}が{違|ちが}う。',
       exampleKo: '세대에 따라 사고방식이 다르다.',
       readingDistractors: ['よだい', 'せいだい', 'せたい'],
-      contextExclude: [467],
+      contextExclude: [467, 458],
     },
     {
       id: 461, word: '戦争', ruby: '{戦争|せんそう}', reading: 'せんそう', meaning: '전쟁',
@@ -102,6 +104,7 @@ export const day10: Day = {
       example: '[[{戦争|せんそう}]]のない{世界|せかい}を{作|つく}りたい。',
       exampleKo: '전쟁 없는 세상을 만들고 싶다.',
       readingDistractors: ['せんぞう', 'せんしょう', 'いくさそう'],
+      contextExclude: [455],
     },
     {
       id: 462, word: '権利', ruby: '{権利|けんり}', reading: 'けんり', meaning: '권리',
@@ -143,6 +146,7 @@ export const day10: Day = {
       example: '{最近|さいきん}、[[{物価|ぶっか}]]がどんどん{上|あ}がっている。',
       exampleKo: '요즘 물가가 계속 오르고 있다.',
       readingDistractors: ['ものか', 'ぶつか', 'もっか'],
+      contextExclude: [464],
     },
     {
       id: 467, word: '文化', ruby: '{文化|ぶんか}', reading: 'ぶんか', meaning: '문화',
@@ -151,7 +155,7 @@ export const day10: Day = {
       example: '{外国|がいこく}の[[{文化|ぶんか}]]を{学|まな}ぶのは{楽|たの}しい。',
       exampleKo: '외국 문화를 배우는 것은 즐겁다.',
       readingDistractors: ['もんか', 'ぶんけ', 'ぶんが'],
-      contextExclude: [451, 452],
+      contextExclude: [451, 452, 454],
     },
     {
       id: 468, word: '賛成', ruby: '{賛成|さんせい}', reading: 'さんせい', meaning: '찬성',

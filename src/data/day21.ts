@@ -25,7 +25,7 @@ export const day21: Day = {
       example: 'ここは{駐車|ちゅうしゃ}[[{禁止|きんし}]]です。',
       exampleKo: '여기는 주차 금지입니다.',
       readingDistractors: ['ぎんし', 'きんじ', 'きんど'],
-      contextExclude: [1004],
+      contextExclude: [1004, 1003],
     },
     {
       id: 1003, word: '許可', ruby: '{許可|きょか}', reading: 'きょか', meaning: '허가',
@@ -76,7 +76,7 @@ export const day21: Day = {
       example: 'ビザの[[{申請|しんせい}]]に{必要|ひつよう}な{書類|しょるい}を{準備|じゅんび}する。',
       exampleKo: '비자 신청에 필요한 서류를 준비한다.',
       readingDistractors: ['しんじょう', 'もうせい', 'しんぜい'],
-      contextExclude: [1007],
+      contextExclude: [1007, 1003],
     },
     {
       id: 1009, word: '提出', ruby: '{提出|ていしゅつ}', reading: 'ていしゅつ', meaning: '제출',
@@ -109,6 +109,7 @@ export const day21: Day = {
       example: '[[{順番|じゅんばん}]]に{並|なら}んでお{待|ま}ちください。',
       exampleKo: '차례대로 줄을 서서 기다려 주세요.',
       readingDistractors: ['じゅんぱん', 'しゅんばん', 'じゅばん'],
+      contextExclude: [1013],
     },
     {
       id: 1013, word: '行列', ruby: '{行列|ぎょうれつ}', reading: 'ぎょうれつ', meaning: '행렬, 긴 줄',
@@ -133,6 +134,7 @@ export const day21: Day = {
       example: '{彼|かれ}はとても[[{礼儀|れいぎ}]]{正|ただ}しい{青年|せいねん}だ。',
       exampleKo: '그는 무척 예의 바른 청년이다.',
       readingDistractors: ['れいき', 'らいぎ', 'れぎ'],
+      contextExclude: [1001],
     },
     {
       id: 1016, word: '立場', ruby: '{立場|たちば}', reading: 'たちば', meaning: '입장',
@@ -149,7 +151,7 @@ export const day21: Day = {
       example: 'この{寮|りょう}には、{夜|よる}{十時|じゅうじ}までに{帰|かえ}るという[[{決|き}まり]]がある。',
       exampleKo: '이 기숙사에는 밤 10시까지 돌아와야 한다는 규칙이 있다.',
       readingDistractors: ['けつまり', 'きめり', 'ぎまり'],
-      contextExclude: [1001],
+      contextExclude: [1001, 1006],
     },
     {
       id: 1018, word: '苦情', ruby: '{苦情|くじょう}', reading: 'くじょう', meaning: '불만, 항의',
@@ -288,7 +290,7 @@ export const day21: Day = {
       tip: '↔ きつい. 規則が緩い(규칙이 느슨하다), 坂が緩い(경사가 완만하다).',
       example: '{痩|や}せたので、このズボンはウエストが[[{緩|ゆる}い]]。',
       exampleKo: '살이 빠져서 이 바지는 허리가 헐렁하다.',
-      readingDistractors: ['かんい', 'ゆるう', 'ぬるい'],
+      readingDistractors: ['かんい', 'ゆるう', 'ゆろい'],
     },
     {
       id: 1035, word: '申し訳ない', ruby: '{申|もう}し{訳|わけ}ない', reading: 'もうしわけない', meaning: '죄송하다',

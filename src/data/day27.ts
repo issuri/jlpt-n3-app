@@ -73,7 +73,7 @@ export const day27: Day = {
       tip: '人の気配(인기척). 気를 け로 읽어요.',
       example: '{誰|だれ}もいないはずなのに、{後|うし}ろに{人|ひと}の[[{気配|けはい}]]を{感|かん}じた。',
       exampleKo: '아무도 없을 텐데 뒤에서 인기척을 느꼈다.',
-      readingDistractors: ['きはい', 'きくばり', 'けばい'],
+      readingDistractors: ['きくばり', 'けばい', 'けっぱい'],
       contextExclude: [1315],
     },
     {
@@ -109,7 +109,7 @@ export const day27: Day = {
       example: '{夜中|よなか}に{台所|だいどころ}で{変|へん}な[[{物音|ものおと}]]がした。',
       exampleKo: '한밤중에 부엌에서 이상한 소리가 났다.',
       readingDistractors: ['ぶつおん', 'ものね', 'ものおん'],
-      contextExclude: [1316],
+      contextExclude: [1316, 1308],
     },
     {
       id: 1313, word: '模様', ruby: '{模様|もよう}', reading: 'もよう', meaning: '무늬',
@@ -127,7 +127,7 @@ export const day27: Day = {
       example: 'このシャツの[[{柄|がら}]]が{気|き}に{入|い}って{買|か}った。',
       exampleKo: '이 셔츠 무늬가 마음에 들어서 샀다.',
       readingDistractors: ['へい', 'から', 'かわ'],
-      contextExclude: [1313],
+      contextExclude: [1313, 1317, 1306],
     },
     {
       id: 1315, word: '視線', ruby: '{視線|しせん}', reading: 'しせん', meaning: '시선',
@@ -161,6 +161,7 @@ export const day27: Day = {
       example: 'ダイヤモンドの[[{輝|かがや}き]]に{目|め}を{奪|うば}われた。',
       exampleKo: '다이아몬드의 광채에 눈을 빼앗겼다.',
       readingDistractors: ['きき', 'かかやき', 'ひかやき'],
+      contextExclude: [1302],
     },
     {
       id: 1319, word: '色彩', ruby: '{色彩|しきさい}', reading: 'しきさい', meaning: '색채',
@@ -176,7 +177,7 @@ export const day27: Day = {
       tip: '寒い+気(け). 寒気がする(오한이 나다).',
       example: '{風邪|かぜ}をひいたのか、{朝|あさ}から[[{寒気|さむけ}]]がする。',
       exampleKo: '감기에 걸렸는지 아침부터 오한이 난다.',
-      readingDistractors: ['かんき', 'さむき', 'さむげ'],
+      readingDistractors: ['かんけ', 'さむき', 'さむげ'],
     },
     // ── 동사 ──────────────────────────────────────────
     {

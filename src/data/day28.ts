@@ -99,6 +99,7 @@ export const day28: Day = {
       example: '{道|みち}が{分|わ}からないときは、[[{交番|こうばん}]]で{聞|き}くといい。',
       exampleKo: '길을 모를 때는 파출소에서 물어보면 된다.',
       readingDistractors: ['こうはん', 'こばん', 'まじばん'],
+      contextExclude: [1369, 1352, 1368],
     },
     {
       id: 1362, word: '消防', ruby: '{消防|しょうぼう}', reading: 'しょうぼう', meaning: '소방',
@@ -107,6 +108,7 @@ export const day28: Day = {
       example: '{火事|かじ}を{見|み}つけたら、すぐ[[{消防|しょうぼう}]]に{電話|でんわ}してください。',
       exampleKo: '화재를 발견하면 바로 소방서에 전화해 주세요.',
       readingDistractors: ['しょうほう', 'しょぼう', 'けしぼう'],
+      contextExclude: [1361],
     },
     {
       id: 1363, word: '救急車', ruby: '{救急車|きゅうきゅうしゃ}', reading: 'きゅうきゅうしゃ', meaning: '구급차',
@@ -181,7 +183,7 @@ export const day28: Day = {
       example: '{旅行|りょこう}の{前|まえ}に、{銀行|ぎんこう}でお{金|かね}を[[{下|お}ろす]]。',
       exampleKo: '여행 전에 은행에서 돈을 찾는다.',
       readingDistractors: ['さろす', 'くだろす', 'おりす'],
-      contextExclude: [1373],
+      contextExclude: [1373, 1372, 1376],
     },
     {
       id: 1372, word: '振り込む', ruby: '{振|ふ}り{込|こ}む', reading: 'ふりこむ', meaning: '이체하다, 송금하다',
@@ -198,7 +200,7 @@ export const day28: Day = {
       example: 'コンビニのATMで{現金|げんきん}を[[{引|ひ}き{出|だ}す]]。',
       exampleKo: '편의점 ATM에서 현금을 인출한다.',
       readingDistractors: ['ひきでる', 'いんしゅつす', 'ひきたす'],
-      contextExclude: [1371],
+      contextExclude: [1371, 1372],
     },
     {
       id: 1374, word: '貸す', ruby: '{貸|か}す', reading: 'かす', meaning: '빌려주다',
@@ -212,8 +214,8 @@ export const day28: Day = {
       id: 1375, word: '落とす', ruby: '{落|お}とす', reading: 'おとす', meaning: '떨어뜨리다, 잃어버리다',
       pos: '동사 / 타동사', posGroup: 'verb',
       tip: '財布を落とす(지갑을 잃어버리다). 자동사는 落ちる.',
-      example: '{財布|さいふ}を[[{落|お}とす]]と、{警察|けいさつ}に{届|とど}けなければならない。',
-      exampleKo: '지갑을 잃어버리면 경찰에 신고해야 한다.',
+      example: '{混|こ}んだ{電車|でんしゃ}の{中|なか}で{財布|さいふ}を[[{落|お}とす]]と、{見|み}つけるのは{大変|たいへん}だ。',
+      exampleKo: '붐비는 전철 안에서 지갑을 떨어뜨리면 찾기 힘들다.',
       readingDistractors: ['らくとす', 'おちす', 'おどす'],
     },
     {

@@ -33,16 +33,16 @@ export const day14: Day = {
       example: '{都心|としん}から{電車|でんしゃ}で{三十分|さんじゅっぷん}の[[{郊外|こうがい}]]に{住|す}んでいる。',
       exampleKo: '도심에서 전철로 30분 걸리는 교외에 살고 있다.',
       readingDistractors: ['こうそと', 'ごうがい', 'こがい'],
-      contextExclude: [652],
+      contextExclude: [652, 654],
     },
     {
       id: 654, word: '地域', ruby: '{地域|ちいき}', reading: 'ちいき', meaning: '지역',
       pos: '명사', posGroup: 'noun',
       tip: '地域の住民(지역 주민). 域은 いき.',
-      example: 'この[[{地域|ちいき}]]は{冬|ふゆ}になると{雪|ゆき}がたくさん{降|ふ}る。',
-      exampleKo: '이 지역은 겨울이 되면 눈이 많이 내린다.',
+      example: '[[{地域|ちいき}]]の{住民|じゅうみん}が{集|あつ}まって、{町|まち}のお{祭|まつ}りの{準備|じゅんび}をした。',
+      exampleKo: '지역 주민들이 모여서 마을 축제 준비를 했다.',
       readingDistractors: ['じいき', 'ちいぎ', 'ちき'],
-      contextExclude: [658],
+      contextExclude: [658, 655],
     },
     {
       id: 655, word: '地元', ruby: '{地元|じもと}', reading: 'じもと', meaning: '고장, 연고지',
@@ -68,7 +68,7 @@ export const day14: Day = {
       tip: '家の周り(집 주위), 周りの人(주변 사람).',
       example: '{池|いけ}の[[{周|まわ}り]]を{一周|いっしゅう}すると、{二|に}キロある。',
       exampleKo: '연못 둘레를 한 바퀴 돌면 2킬로미터다.',
-      readingDistractors: ['しゅうり', 'めぐり', 'まえり'],
+      readingDistractors: ['しゅうり', 'まあり', 'まえり'],
     },
     {
       id: 658, word: '辺り', ruby: '{辺|あた}り', reading: 'あたり', meaning: '근처, 부근',
@@ -76,8 +76,8 @@ export const day14: Day = {
       tip: 'この辺り(이 근처). 辺(へん)으로도 읽어요.',
       example: 'この[[{辺|あた}り]]に{郵便局|ゆうびんきょく}はありますか。',
       exampleKo: '이 근처에 우체국이 있나요?',
-      readingDistractors: ['へんり', 'あだり', 'ほとり'],
-      contextExclude: [654],
+      readingDistractors: ['へんり', 'あだり', 'あとり'],
+      contextExclude: [654, 659, 663, 662, 657],
     },
     {
       id: 659, word: '通り', ruby: '{通|とお}り', reading: 'とおり', meaning: '길, 거리',
@@ -94,7 +94,8 @@ export const day14: Day = {
       tip: '角を曲がる(모퉁이를 돌다). 角度(かくど)의 角.',
       example: '{次|つぎ}の[[{角|かど}]]を{右|みぎ}に{曲|ま}がってください。',
       exampleKo: '다음 모퉁이를 오른쪽으로 돌아 주세요.',
-      readingDistractors: ['かく', 'つの', 'がど'],
+      readingDistractors: ['かく', 'かと', 'がど'],
+      contextExclude: [659],
     },
     {
       id: 661, word: '向かい', ruby: '{向|む}かい', reading: 'むかい', meaning: '맞은편',
@@ -103,7 +104,7 @@ export const day14: Day = {
       example: '{駅|えき}の[[{向|む}かい]]に{新|あたら}しいパン{屋|や}ができた。',
       exampleKo: '역 맞은편에 새 빵집이 생겼다.',
       readingDistractors: ['こうかい', 'むがい', 'むけい'],
-      contextExclude: [657, 660],
+      contextExclude: [657, 660, 658, 662, 663, 664],
     },
     {
       id: 662, word: '建物', ruby: '{建物|たてもの}', reading: 'たてもの', meaning: '건물',
@@ -120,7 +121,7 @@ export const day14: Day = {
       example: '{駅前|えきまえ}の[[{商店街|しょうてんがい}]]には{八百屋|やおや}や{魚屋|さかなや}が{並|なら}んでいる。',
       exampleKo: '역 앞 상점가에는 채소 가게랑 생선 가게가 늘어서 있다.',
       readingDistractors: ['しょうてんかい', 'しょてんがい', 'しょうみせがい'],
-      contextExclude: [659],
+      contextExclude: [659, 664],
     },
     {
       id: 664, word: '広場', ruby: '{広場|ひろば}', reading: 'ひろば', meaning: '광장',
@@ -129,7 +130,7 @@ export const day14: Day = {
       example: '{駅前|えきまえ}の[[{広場|ひろば}]]で{夏祭|なつまつ}りが{行|おこな}われる。',
       exampleKo: '역 앞 광장에서 여름 축제가 열린다.',
       readingDistractors: ['こうじょう', 'ひろじょう', 'ひろは'],
-      contextExclude: [663],
+      contextExclude: [663, 659],
     },
     {
       id: 665, word: '歩道', ruby: '{歩道|ほどう}', reading: 'ほどう', meaning: '보도, 인도',
@@ -138,7 +139,7 @@ export const day14: Day = {
       example: '{車|くるま}が[[{歩道|ほどう}]]に{入|はい}ってきて、とても{危|あぶ}なかった。',
       exampleKo: '차가 인도로 들어와서 무척 위험했다.',
       readingDistractors: ['ほどお', 'あるきみち', 'ぽどう'],
-      contextExclude: [664],
+      contextExclude: [664, 663],
     },
     {
       id: 666, word: '港', ruby: '{港|みなと}', reading: 'みなと', meaning: '항구',
@@ -202,8 +203,8 @@ export const day14: Day = {
       id: 673, word: '見つかる', ruby: '{見|み}つかる', reading: 'みつかる', meaning: '발견되다, 찾게 되다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '鍵が見つかる(열쇠를 찾다). 타동사는 見つける.',
-      example: 'なくした{鍵|かぎ}がやっと[[{見|み}つかる]]と、ほっとした。',
-      exampleKo: '잃어버린 열쇠를 겨우 찾자 안심했다.',
+      example: 'なくした{鍵|かぎ}が[[{見|み}つかる]]まで、{部屋中|へやじゅう}を{探|さが}した。',
+      exampleKo: '잃어버린 열쇠가 나올 때까지 방 안을 다 뒤졌다.',
       readingDistractors: ['みつける', 'みづかる', 'けんつかる'],
     },
     {
@@ -277,7 +278,7 @@ export const day14: Day = {
       tip: '町が栄える(마을이 번창하다). 栄養(えいよう)의 栄.',
       example: '{鉄道|てつどう}ができて、この{町|まち}は{商業|しょうぎょう}で[[{栄|さか}える]]ようになった。',
       exampleKo: '철도가 생겨서 이 마을은 상업으로 번창하게 되었다.',
-      readingDistractors: ['えいえる', 'さかる', 'はえる'],
+      readingDistractors: ['えいえる', 'さかる', 'さかいる'],
     },
     {
       id: 683, word: '引っ越す', ruby: '{引|ひ}っ{越|こ}す', reading: 'ひっこす', meaning: '이사하다',
@@ -303,8 +304,8 @@ export const day14: Day = {
       id: 685, word: '薄暗い', ruby: '{薄暗|うすぐら}い', reading: 'うすぐらい', meaning: '어둑어둑하다',
       pos: 'い형용사', posGroup: 'i-adj',
       tip: '薄い+暗い. 완전히 어둡지는 않은 상태.',
-      example: '{夕方|ゆうがた}になって、{部屋|へや}の{中|なか}が[[{薄暗|うすぐら}い]]。',
-      exampleKo: '해 질 녘이 되어 방 안이 어둑어둑하다.',
+      example: '{電気|でんき}をつけていない{部屋|へや}の{中|なか}は[[{薄暗|うすぐら}い]]。',
+      exampleKo: '불을 켜지 않은 방 안은 어둑어둑하다.',
       readingDistractors: ['うすくらい', 'はくあんい', 'うすぐろい'],
     },
     {
@@ -353,7 +354,7 @@ export const day14: Day = {
       tip: '身近な問題(우리 주변의 문제). 近을 ぢか로 읽어요.',
       example: 'ゴミの{問題|もんだい}は{私|わたし}たちにとって[[{身近|みぢか}]]な{問題|もんだい}だ。',
       exampleKo: '쓰레기 문제는 우리에게 가까운 문제다.',
-      readingDistractors: ['みじか', 'しんきん', 'みちか'],
+      readingDistractors: ['しんちか', 'しんきん', 'みちか'],
     },
     // ── 부사 ──────────────────────────────────────────
     {

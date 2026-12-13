@@ -33,6 +33,7 @@ export const day13: Day = {
       example: '{祖母|そぼ}は[[{孫|まご}]]の{顔|かお}を{見|み}るのを{楽|たの}しみにしている。',
       exampleKo: '할머니는 손주 얼굴 보는 것을 기대하고 있다.',
       readingDistractors: ['そん', 'まこ', 'まんご'],
+      contextExclude: [601, 604],
     },
     {
       id: 604, word: '双子', ruby: '{双子|ふたご}', reading: 'ふたご', meaning: '쌍둥이',
@@ -58,7 +59,7 @@ export const day13: Day = {
       example: '[[{後輩|こうはい}]]が{仕事|しごと}を{覚|おぼ}えるまで、{私|わたし}が{教|おし}えることになった。',
       exampleKo: '후배가 일을 익힐 때까지 내가 가르치게 되었다.',
       readingDistractors: ['ごはい', 'こうばい', 'あとはい'],
-      contextExclude: [605],
+      contextExclude: [605, 603],
     },
     {
       id: 607, word: '仲間', ruby: '{仲間|なかま}', reading: 'なかま', meaning: '동료, 한패',
@@ -67,7 +68,7 @@ export const day13: Day = {
       example: '{同|おな}じ{目標|もくひょう}を{持|も}つ[[{仲間|なかま}]]と{一緒|いっしょ}にがんばる。',
       exampleKo: '같은 목표를 가진 동료와 함께 힘낸다.',
       readingDistractors: ['ちゅうかん', 'なかあいだ', 'なかけん'],
-      contextExclude: [608],
+      contextExclude: [608, 605, 606, 609],
     },
     {
       id: 608, word: '知り合い', ruby: '{知|し}り{合|あ}い', reading: 'しりあい', meaning: '아는 사람, 지인',
@@ -85,13 +86,14 @@ export const day13: Day = {
       example: '{兄|あに}には{三年|さんねん}{付|つ}き{合|あ}っている[[{恋人|こいびと}]]がいる。',
       exampleKo: '형에게는 3년 사귄 애인이 있다.',
       readingDistractors: ['れんじん', 'こいひと', 'こいにん'],
+      contextExclude: [611],
     },
     {
       id: 610, word: '他人', ruby: '{他人|たにん}', reading: 'たにん', meaning: '남, 타인',
       pos: '명사', posGroup: 'noun',
       tip: '自分以外の人. 赤の他人(생판 남).',
-      example: '[[{他人|たにん}]]の{物|もの}を{勝手|かって}に{使|つか}ってはいけない。',
-      exampleKo: '남의 물건을 마음대로 써서는 안 된다.',
+      example: 'あの{人|ひと}とは、{名前|なまえ}も{知|し}らない{赤|あか}の[[{他人|たにん}]]だ。',
+      exampleKo: '그 사람과는 이름도 모르는 생판 남이다.',
       readingDistractors: ['たじん', 'ほかにん', 'だにん'],
       contextExclude: [611],
     },
@@ -110,7 +112,7 @@ export const day13: Day = {
       example: '{彼|かれ}とは{小学生|しょうがくせい}のときからの{長|なが}い[[{付|つ}き{合|あ}い]]だ。',
       exampleKo: '그와는 초등학생 때부터 오래 사귄 사이다.',
       readingDistractors: ['つきあわい', 'ふきあい', 'つきごうい'],
-      contextExclude: [613],
+      contextExclude: [613, 608, 607],
     },
     {
       id: 613, word: '仲', ruby: '{仲|なか}', reading: 'なか', meaning: '사이, 관계',
@@ -178,6 +180,7 @@ export const day13: Day = {
       example: '{妻|つま}は{私|わたし}より{三|みっ}つ[[{年上|としうえ}]]だ。',
       exampleKo: '아내는 나보다 세 살 연상이다.',
       readingDistractors: ['ねんじょう', 'としじょう', 'としかみ'],
+      contextExclude: [605],
     },
     // ── 동사 ──────────────────────────────────────────
     {
@@ -195,7 +198,7 @@ export const day13: Day = {
       tip: '映画に誘う(영화 보자고 하다). 誘い는 명사형.',
       example: '{今度|こんど}、{友達|ともだち}を{映画|えいが}に[[{誘|さそ}う]]つもりだ。',
       exampleKo: '다음에 친구에게 영화 보러 가자고 할 생각이다.',
-      readingDistractors: ['さぞう', 'ゆうう', 'いざなう'],
+      readingDistractors: ['さぞう', 'ゆうう', 'いざそう'],
     },
     {
       id: 623, word: '訪ねる', ruby: '{訪|たず}ねる', reading: 'たずねる', meaning: '방문하다',
@@ -425,7 +428,7 @@ export const day13: Day = {
     {
       id: 650, word: 'プライベート', ruby: 'プライベート', reading: 'プライベート', meaning: '사적인 일, 개인 생활',
       pos: '명사 / 카타카나어', posGroup: 'katakana',
-      tip: 'プライベートな話(사적인 이야기). 줄여서 プライベ.',
+      tip: 'プライベートな話(사적인 이야기), プライベートの時間(개인 시간).',
       example: '[[プライベート]]なことはあまり{聞|き}かないでください。',
       exampleKo: '사적인 것은 너무 묻지 말아 주세요.',
     },

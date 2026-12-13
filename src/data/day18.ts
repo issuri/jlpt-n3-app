@@ -16,6 +16,7 @@ export const day18: Day = {
       example: '{散歩|さんぽ}をしていたら、いい[[{考|かんが}え]]が{浮|う}かんだ。',
       exampleKo: '산책을 하고 있었더니 좋은 생각이 떠올랐다.',
       readingDistractors: ['こうえ', 'かんかえ', 'かんがい'],
+      contextExclude: [870],
     },
     {
       id: 852, word: '判断', ruby: '{判断|はんだん}', reading: 'はんだん', meaning: '판단',
@@ -24,7 +25,7 @@ export const day18: Day = {
       example: 'どちらが{正|ただ}しいか、[[{判断|はんだん}]]が{難|むずか}しい。',
       exampleKo: '어느 쪽이 옳은지 판단이 어렵다.',
       readingDistractors: ['はんたん', 'ばんだん', 'はんでん'],
-      contextExclude: [869, 859],
+      contextExclude: [869, 859, 868],
     },
     {
       id: 853, word: '決心', ruby: '{決心|けっしん}', reading: 'けっしん', meaning: '결심',
@@ -33,6 +34,7 @@ export const day18: Day = {
       example: '{悩|なや}んだ{末|すえ}、{会社|かいしゃ}を{辞|や}める[[{決心|けっしん}]]をした。',
       exampleKo: '고민 끝에 회사를 그만둘 결심을 했다.',
       readingDistractors: ['けつしん', 'きめしん', 'けっじん'],
+      contextExclude: [852, 854],
     },
     {
       id: 854, word: '想像', ruby: '{想像|そうぞう}', reading: 'そうぞう', meaning: '상상',
@@ -50,7 +52,7 @@ export const day18: Day = {
       example: '{先生|せんせい}の{説明|せつめい}はすぐ[[{理解|りかい}]]できた。',
       exampleKo: '선생님 설명은 금방 이해할 수 있었다.',
       readingDistractors: ['りげ', 'りけい', 'りがい'],
-      contextExclude: [867],
+      contextExclude: [867, 868],
     },
     {
       id: 856, word: '記憶', ruby: '{記憶|きおく}', reading: 'きおく', meaning: '기억',
@@ -75,6 +77,7 @@ export const day18: Day = {
       example: '{何|なに}か[[{疑問|ぎもん}]]があれば、{遠慮|えんりょ}なく{聞|き}いてください。',
       exampleKo: '뭔가 의문이 있으면 사양 말고 물어보세요.',
       readingDistractors: ['ぎむん', 'きもん', 'うたもん'],
+      contextExclude: [851, 865],
     },
     {
       id: 859, word: '予想', ruby: '{予想|よそう}', reading: 'よそう', meaning: '예상',
@@ -124,6 +127,7 @@ export const day18: Day = {
       example: '{映画|えいが}を{見|み}た[[{感想|かんそう}]]を{聞|き}かせてください。',
       exampleKo: '영화를 본 소감을 들려주세요.',
       readingDistractors: ['かんぞう', 'かんしょう', 'かんそ'],
+      contextExclude: [857],
     },
     {
       id: 865, word: '反対', ruby: '{反対|はんたい}', reading: 'はんたい', meaning: '반대',
@@ -132,6 +136,7 @@ export const day18: Day = {
       example: '{両親|りょうしん}は{私|わたし}の{留学|りゅうがく}に[[{反対|はんたい}]]した。',
       exampleKo: '부모님은 내 유학에 반대했다.',
       readingDistractors: ['はんだい', 'ほんたい', 'はんつい'],
+      contextExclude: [867],
     },
     {
       id: 866, word: '誤解', ruby: '{誤解|ごかい}', reading: 'ごかい', meaning: '오해',
@@ -165,7 +170,7 @@ export const day18: Day = {
       example: 'この{二|ふた}つの{言葉|ことば}の[[{区別|くべつ}]]がつかない。',
       exampleKo: '이 두 단어의 구별이 안 된다.',
       readingDistractors: ['くわけ', 'くへつ', 'こべつ'],
-      contextExclude: [852],
+      contextExclude: [852, 854],
     },
     {
       id: 870, word: '工夫', ruby: '{工夫|くふう}', reading: 'くふう', meaning: '궁리, 고안',
@@ -297,7 +302,7 @@ export const day18: Day = {
       tip: '↔ 鋭い. 感覚が鈍い(감각이 둔하다).',
       example: '{私|わたし}は{運動神経|うんどうしんけい}が[[{鈍|にぶ}い]]ので、スポーツが{苦手|にがて}だ。',
       exampleKo: '나는 운동 신경이 둔해서 스포츠를 잘 못한다.',
-      readingDistractors: ['どんい', 'のろい', 'にぷい'],
+      readingDistractors: ['どんい', 'にふい', 'にぷい'],
     },
     {
       id: 886, word: '甘い', ruby: '{甘|あま}い', reading: 'あまい', meaning: '달다, 안이하다',
@@ -305,7 +310,7 @@ export const day18: Day = {
       tip: '考えが甘い(생각이 안이하다), 子どもに甘い(아이에게 무르다).',
       example: '{勉強|べんきょう}しないで{合格|ごうかく}できると{思|おも}うのは、{考|かんが}えが[[{甘|あま}い]]。',
       exampleKo: '공부하지 않고 합격할 수 있다고 생각하는 것은 생각이 안이하다.',
-      readingDistractors: ['かんい', 'うまい', 'あまあい'],
+      readingDistractors: ['かんい', 'かまい', 'あまあい'],
     },
     {
       id: 887, word: '疑わしい', ruby: '{疑|うたが}わしい', reading: 'うたがわしい', meaning: '의심스럽다',

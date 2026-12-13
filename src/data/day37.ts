@@ -193,7 +193,7 @@ export const day37: Day = {
     },
     {
       id: 1823, word: '巡る', ruby: '{巡|めぐ}る', reading: 'めぐる', meaning: '돌아다니다, 순회하다',
-      pos: '동사 / 타동사', posGroup: 'verb',
+      pos: '동사 / 자동사', posGroup: 'verb',
       tip: '名所を巡る(명소를 돌아보다).',
       example: 'バスで{町|まち}の{名所|めいしょ}を[[{巡|めぐ}る]]ツアーに{参加|さんか}した。',
       exampleKo: '버스로 마을 명소를 도는 투어에 참가했다.',

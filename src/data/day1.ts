@@ -24,7 +24,7 @@ export const day1: Day = {
       example: '{旅行|りょこう}の[[{準備|じゅんび}]]はもうできましたか。',
       exampleKo: '여행 준비는 벌써 다 됐나요?',
       readingDistractors: ['じゅんぴ', 'しゅんび', 'じゅうび'],
-      contextExclude: [4],
+      contextExclude: [4, 14],
     },
     {
       id: 3, word: '約束', ruby: '{約束|やくそく}', reading: 'やくそく', meaning: '약속',
@@ -42,7 +42,7 @@ export const day1: Day = {
       example: '{週末|しゅうまつ}の[[{予定|よてい}]]はまだ{決|き}まっていない。',
       exampleKo: '주말 예정은 아직 정해지지 않았다.',
       readingDistractors: ['よでい', 'ようてい', 'よじょう'],
-      contextExclude: [3],
+      contextExclude: [3, 13],
     },
     {
       id: 5, word: '理由', ruby: '{理由|りゆう}', reading: 'りゆう', meaning: '이유',
@@ -76,6 +76,7 @@ export const day1: Day = {
       example: '{二人|ふたり}はどんな[[{関係|かんけい}]]ですか。',
       exampleKo: '두 사람은 어떤 관계인가요?',
       readingDistractors: ['かんけ', 'がんけい', 'かんかい'],
+      contextExclude: [10],
     },
     {
       id: 9, word: '機会', ruby: '{機会|きかい}', reading: 'きかい', meaning: '기회',
@@ -84,7 +85,7 @@ export const day1: Day = {
       example: '{日本語|にほんご}を{話|はな}す[[{機会|きかい}]]があまりない。',
       exampleKo: '일본어를 말할 기회가 별로 없다.',
       readingDistractors: ['きがい', 'ぎかい', 'きけい'],
-      contextExclude: [6],
+      contextExclude: [6, 1],
     },
     {
       id: 10, word: '様子', ruby: '{様子|ようす}', reading: 'ようす', meaning: '모습, 상태',
@@ -93,7 +94,7 @@ export const day1: Day = {
       example: '{今日|きょう}は{子|こ}どもの[[{様子|ようす}]]がいつもと{違|ちが}う。',
       exampleKo: '오늘은 아이의 상태가 평소와 다르다.',
       readingDistractors: ['ようし', 'さまこ', 'ようず'],
-      contextExclude: [6, 11],
+      contextExclude: [6, 11, 4],
     },
     {
       id: 11, word: '意見', ruby: '{意見|いけん}', reading: 'いけん', meaning: '의견',
@@ -102,7 +103,7 @@ export const day1: Day = {
       example: '{会議|かいぎ}で{自分|じぶん}の[[{意見|いけん}]]をはっきり{言|い}った。',
       exampleKo: '회의에서 내 의견을 분명히 말했다.',
       readingDistractors: ['いげん', 'いっけん', 'いかん'],
-      contextExclude: [5],
+      contextExclude: [5, 4],
     },
     {
       id: 12, word: '番組', ruby: '{番組|ばんぐみ}', reading: 'ばんぐみ', meaning: '(방송) 프로그램',
@@ -189,7 +190,7 @@ export const day1: Day = {
       example: '{新|あたら}しい{仕事|しごと}にもすぐ[[{慣|な}れる]]と{思|おも}う。',
       exampleKo: '새 일에도 금방 익숙해질 거라고 생각한다.',
       readingDistractors: ['かんれる', 'なられる', 'ねれる'],
-      contextExclude: [27],
+      contextExclude: [27, 22],
     },
     {
       id: 22, word: '迷う', ruby: '{迷|まよ}う', reading: 'まよう', meaning: '길을 잃다, 망설이다',
@@ -215,7 +216,7 @@ export const day1: Day = {
       example: '{旅行|りょこう}の{行|い}き{先|さき}はみんなで[[{決|き}める]]ことにした。',
       exampleKo: '여행지는 다 같이 정하기로 했다.',
       readingDistractors: ['けめる', 'ぎめる', 'きまる'],
-      contextExclude: [19],
+      contextExclude: [19, 20],
     },
     {
       id: 25, word: '伝える', ruby: '{伝|つた}える', reading: 'つたえる', meaning: '전하다, 알리다',
@@ -224,6 +225,7 @@ export const day1: Day = {
       example: '{先生|せんせい}に{明日|あした}{休|やす}むと[[{伝|つた}える]]のを{忘|わす}れた。',
       exampleKo: '선생님께 내일 쉰다고 전하는 것을 잊었다.',
       readingDistractors: ['でんえる', 'つだえる', 'つかえる'],
+      contextExclude: [17],
     },
     {
       id: 26, word: '守る', ruby: '{守|まも}る', reading: 'まもる', meaning: '지키다',

@@ -16,7 +16,7 @@ export const day16: Day = {
       example: '{日本語|にほんご}で{簡単|かんたん}な[[{会話|かいわ}]]ができるようになった。',
       exampleKo: '일본어로 간단한 대화를 할 수 있게 되었다.',
       readingDistractors: ['かいは', 'あいわ', 'がいわ'],
-      contextExclude: [770],
+      contextExclude: [770, 753, 759],
     },
     {
       id: 752, word: '話題', ruby: '{話題|わだい}', reading: 'わだい', meaning: '화제',
@@ -33,6 +33,7 @@ export const day16: Day = {
       example: '{一週間前|いっしゅうかんまえ}にメールを{送|おく}ったが、まだ[[{返事|へんじ}]]がない。',
       exampleKo: '일주일 전에 메일을 보냈지만 아직 답장이 없다.',
       readingDistractors: ['へんごと', 'かえじ', 'へんし'],
+      contextExclude: [754],
     },
     {
       id: 754, word: '伝言', ruby: '{伝言|でんごん}', reading: 'でんごん', meaning: '전언, 메시지',
@@ -41,6 +42,7 @@ export const day16: Day = {
       example: '{田中|たなか}さんに[[{伝言|でんごん}]]をお{願|ねが}いできますか。',
       exampleKo: '다나카 씨에게 말씀 좀 전해 주실 수 있나요?',
       readingDistractors: ['でんげん', 'つたごん', 'てんごん'],
+      contextExclude: [770, 753, 762],
     },
     {
       id: 755, word: '言葉遣い', ruby: '{言葉遣|ことばづか}い', reading: 'ことばづかい', meaning: '말씨, 말투',
@@ -49,7 +51,7 @@ export const day16: Day = {
       example: '{目上|めうえ}の{人|ひと}と{話|はな}すときは[[{言葉遣|ことばづか}い]]に{気|き}をつけなさい。',
       exampleKo: '윗사람과 이야기할 때는 말씨에 신경 쓰세요.',
       readingDistractors: ['ことばつかい', 'げんようづかい', 'ことはづかい'],
-      contextExclude: [766, 756],
+      contextExclude: [766, 756, 758, 759],
     },
     {
       id: 756, word: '敬語', ruby: '{敬語|けいご}', reading: 'けいご', meaning: '경어, 존댓말',
@@ -83,6 +85,7 @@ export const day16: Day = {
       example: '{日本語|にほんご}には、{断|ことわ}るときの{柔|やわ}らかい[[{表現|ひょうげん}]]がたくさんある。',
       exampleKo: '일본어에는 거절할 때 쓰는 부드러운 표현이 많다.',
       readingDistractors: ['ひょげん', 'ひょうけん', 'おもてげん'],
+      contextExclude: [761],
     },
     {
       id: 760, word: '内緒', ruby: '{内緒|ないしょ}', reading: 'ないしょ', meaning: '비밀',
@@ -158,6 +161,7 @@ export const day16: Day = {
       example: '{祖父|そふ}はよく[[{独|ひと}り{言|ごと}]]を{言|い}っている。',
       exampleKo: '할아버지는 자주 혼잣말을 하신다.',
       readingDistractors: ['どくげん', 'ひとりこと', 'ひとりごん'],
+      contextExclude: [761],
     },
     {
       id: 769, word: '外国語', ruby: '{外国語|がいこくご}', reading: 'がいこくご', meaning: '외국어',
@@ -166,6 +170,7 @@ export const day16: Day = {
       example: '{姉|あね}は{三|みっ}つの[[{外国語|がいこくご}]]が{話|はな}せる。',
       exampleKo: '언니는 세 가지 외국어를 할 줄 안다.',
       readingDistractors: ['かいこくご', 'がいごくご', 'そとこくご'],
+      contextExclude: [757],
     },
     {
       id: 770, word: '通訳', ruby: '{通訳|つうやく}', reading: 'つうやく', meaning: '통역',
@@ -216,7 +221,7 @@ export const day16: Day = {
       tip: '아주 작은 목소리로 말하다.',
       example: '{彼女|かのじょ}は{私|わたし}の{耳元|みみもと}で「ありがとう」と[[{囁|ささや}く]]。',
       exampleKo: '그녀는 내 귓가에 "고마워"라고 속삭인다.',
-      readingDistractors: ['さざやく', 'しょうく', 'ささめく'],
+      readingDistractors: ['さざやく', 'しょうく', 'ささあく'],
     },
     {
       id: 776, word: '頷く', ruby: '{頷|うなず}く', reading: 'うなずく', meaning: '고개를 끄덕이다',
@@ -224,7 +229,7 @@ export const day16: Day = {
       tip: '동의·이해의 표시.',
       example: '{学生|がくせい}たちは{先生|せんせい}の{説明|せつめい}に[[{頷|うなず}く]]ばかりだった。',
       exampleKo: '학생들은 선생님 설명에 고개만 끄덕였다.',
-      readingDistractors: ['うなづく', 'がんく', 'うなすく'],
+      readingDistractors: ['うなじく', 'がんく', 'うなすく'],
     },
     {
       id: 777, word: '尋ねる', ruby: '{尋|たず}ねる', reading: 'たずねる', meaning: '묻다',

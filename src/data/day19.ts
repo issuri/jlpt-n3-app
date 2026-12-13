@@ -67,7 +67,7 @@ export const day19: Day = {
       example: '{科学技術|かがくぎじゅつ}は{急速|きゅうそく}に[[{進歩|しんぽ}]]している。',
       exampleKo: '과학 기술은 빠르게 진보하고 있다.',
       readingDistractors: ['しんほ', 'しんぼ', 'すすぽ'],
-      contextExclude: [908],
+      contextExclude: [908, 909, 901],
     },
     {
       id: 908, word: '発展', ruby: '{発展|はってん}', reading: 'はってん', meaning: '발전',
@@ -76,7 +76,7 @@ export const day19: Day = {
       example: 'この{町|まち}は{鉄道|てつどう}とともに[[{発展|はってん}]]した。',
       exampleKo: '이 마을은 철도와 함께 발전했다.',
       readingDistractors: ['はつてん', 'ほってん', 'はってい'],
-      contextExclude: [907, 909],
+      contextExclude: [907, 909, 901],
     },
     {
       id: 909, word: '成長', ruby: '{成長|せいちょう}', reading: 'せいちょう', meaning: '성장',
@@ -117,6 +117,7 @@ export const day19: Day = {
       example: '{新|あたら}しい{駅|えき}は{来年|らいねん}の{春|はる}に[[{完成|かんせい}]]する{予定|よてい}だ。',
       exampleKo: '새 역은 내년 봄에 완성될 예정이다.',
       readingDistractors: ['かんじょう', 'がんせい', 'かんぜい'],
+      contextExclude: [916],
     },
     {
       id: 914, word: '中止', ruby: '{中止|ちゅうし}', reading: 'ちゅうし', meaning: '중지, 취소',
@@ -151,7 +152,7 @@ export const day19: Day = {
       example: '{本日|ほんじつ}の{営業|えいぎょう}は[[{終了|しゅうりょう}]]しました。',
       exampleKo: '오늘 영업은 종료했습니다.',
       readingDistractors: ['しゅりょう', 'しゅうりょ', 'おわりょう'],
-      contextExclude: [914],
+      contextExclude: [914, 916],
     },
     {
       id: 918, word: '限界', ruby: '{限界|げんかい}', reading: 'げんかい', meaning: '한계',
@@ -256,8 +257,8 @@ export const day19: Day = {
       id: 930, word: '弱まる', ruby: '{弱|よわ}まる', reading: 'よわまる', meaning: '약해지다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '風が弱まる(바람이 약해지다). ↔ 強まる.',
-      example: '{夜|よる}になって、{台風|たいふう}の{風|かぜ}がやっと[[{弱|よわ}まる]]。',
-      exampleKo: '밤이 되어 태풍 바람이 겨우 약해진다.',
+      example: '{台風|たいふう}が{過|す}ぎると、{風|かぜ}が{少|すこ}しずつ[[{弱|よわ}まる]]。',
+      exampleKo: '태풍이 지나가면 바람이 조금씩 약해진다.',
       readingDistractors: ['じゃくまる', 'よわめる', 'よはまる'],
     },
     {
@@ -314,7 +315,7 @@ export const day19: Day = {
       tip: '円い로도 써요. 丸(まる, 동그라미).',
       example: '{地球|ちきゅう}は[[{丸|まる}い]]と{初|はじ}めて{言|い}ったのは{誰|だれ}だろう。',
       exampleKo: '지구가 둥글다고 처음 말한 사람은 누구일까.',
-      readingDistractors: ['がんい', 'まるいい', 'まろい'],
+      readingDistractors: ['がんい', 'まるいい', 'まるう'],
     },
     // ── な형용사 ──────────────────────────────────────────
     {

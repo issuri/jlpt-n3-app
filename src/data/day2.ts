@@ -24,6 +24,7 @@ export const day2: Day = {
       example: '{夏休|なつやす}みの[[{宿題|しゅくだい}]]がまだ{終|お}わらない。',
       exampleKo: '여름방학 숙제가 아직 안 끝났다.',
       readingDistractors: ['しゅくたい', 'しゅうだい', 'じゅくだい'],
+      contextExclude: [54],
     },
     {
       id: 53, word: '成績', ruby: '{成績|せいせき}', reading: 'せいせき', meaning: '성적',
@@ -57,7 +58,7 @@ export const day2: Day = {
       example: 'この{問題|もんだい}の[[{答|こた}え]]がわかりますか。',
       exampleKo: '이 문제의 답을 알겠어요?',
       readingDistractors: ['こだえ', 'とうえ', 'こたい'],
-      contextExclude: [58, 67],
+      contextExclude: [58, 67, 68],
     },
     {
       id: 57, word: '説明', ruby: '{説明|せつめい}', reading: 'せつめい', meaning: '설명',
@@ -66,7 +67,7 @@ export const day2: Day = {
       example: '{先生|せんせい}の[[{説明|せつめい}]]はとてもわかりやすい。',
       exampleKo: '선생님의 설명은 아주 알기 쉽다.',
       readingDistractors: ['せつめ', 'せつまい', 'ぜつめい'],
-      contextExclude: [51, 60],
+      contextExclude: [51, 60, 55, 56, 65],
     },
     {
       id: 58, word: '意味', ruby: '{意味|いみ}', reading: 'いみ', meaning: '의미, 뜻',
@@ -150,6 +151,7 @@ export const day2: Day = {
       example: 'この{本|ほん}の[[{内容|ないよう}]]を{簡単|かんたん}に{説明|せつめい}してください。',
       exampleKo: '이 책의 내용을 간단히 설명해 주세요.',
       readingDistractors: ['ないゆう', 'うちよう', 'ないおう'],
+      contextExclude: [58],
     },
     {
       id: 68, word: '計算', ruby: '{計算|けいさん}', reading: 'けいさん', meaning: '계산',
@@ -158,7 +160,7 @@ export const day2: Day = {
       example: '[[{計算|けいさん}]]を{間違|まちが}えて、{点|てん}が{取|と}れなかった。',
       exampleKo: '계산을 틀려서 점수를 받지 못했다.',
       readingDistractors: ['けさん', 'けいざん', 'かいさん'],
-      contextExclude: [56, 58, 60],
+      contextExclude: [56, 58, 60, 59],
     },
 
     // ── 동사 ──────────────────────────────────────────
@@ -177,6 +179,7 @@ export const day2: Day = {
       example: '{祖母|そぼ}から{料理|りょうり}を[[{教|おそ}わる]]のが{楽|たの}しみだ。',
       exampleKo: '할머니께 요리를 배우는 것이 기대된다.',
       readingDistractors: ['おしわる', 'きょうわる', 'おそかる'],
+      contextExclude: [69],
     },
     {
       id: 71, word: '調べる', ruby: '{調|しら}べる', reading: 'しらべる', meaning: '조사하다, 찾아보다',
@@ -193,7 +196,7 @@ export const day2: Day = {
       example: '{漢字|かんじ}の{読|よ}み{方|かた}をよく[[{間違|まちが}える]]。',
       exampleKo: '한자 읽는 법을 자주 틀린다.',
       readingDistractors: ['まちかえる', 'かんちがえる', 'まじがえる'],
-      contextExclude: [69, 71],
+      contextExclude: [69, 71, 79],
     },
     {
       id: 73, word: '数える', ruby: '{数|かぞ}える', reading: 'かぞえる', meaning: '세다',
@@ -319,7 +322,7 @@ export const day2: Day = {
       tip: '頭がいい와 비슷해요. 賢い選択 = 현명한 선택.',
       example: 'うちの{犬|いぬ}はとても[[{賢|かしこ}い]]。',
       exampleKo: '우리 개는 아주 영리하다.',
-      readingDistractors: ['けんい', 'かしごい', 'さかしい'],
+      readingDistractors: ['けんい', 'かしごい', 'かしかい'],
     },
 
     // ── な형용사 ─────────────────────────────────────

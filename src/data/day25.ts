@@ -16,7 +16,7 @@ export const day25: Day = {
       example: '[[{科学|かがく}]]の{進歩|しんぽ}によって、{生活|せいかつ}は{便利|べんり}になった。',
       exampleKo: '과학의 진보로 생활은 편리해졌다.',
       readingDistractors: ['かかく', 'かがっく', 'かがくう'],
-      contextExclude: [1208],
+      contextExclude: [1208, 1202],
     },
     {
       id: 1202, word: '研究', ruby: '{研究|けんきゅう}', reading: 'けんきゅう', meaning: '연구',
@@ -42,7 +42,7 @@ export const day25: Day = {
       example: '[[{数学|すうがく}]]の{問題|もんだい}を{解|と}くのが{好|す}きだ。',
       exampleKo: '수학 문제를 푸는 것을 좋아한다.',
       readingDistractors: ['かずがく', 'すがく', 'すうかく'],
-      contextExclude: [1207, 1208],
+      contextExclude: [1207, 1208, 1206, 1205, 1201],
     },
     {
       id: 1205, word: '歴史', ruby: '{歴史|れきし}', reading: 'れきし', meaning: '역사',
@@ -68,6 +68,7 @@ export const day25: Day = {
       example: '[[{物理|ぶつり}]]は{力|ちから}や{光|ひかり}について{学|まな}ぶ{学問|がくもん}だ。',
       exampleKo: '물리는 힘과 빛에 대해 배우는 학문이다.',
       readingDistractors: ['ものり', 'ぶっり', 'もつり'],
+      contextExclude: [1201],
     },
     {
       id: 1208, word: '化学', ruby: '{化学|かがく}', reading: 'かがく', meaning: '화학',
@@ -125,6 +126,7 @@ export const day25: Day = {
       example: '{会議|かいぎ}で{使|つか}う[[{資料|しりょう}]]をコピーしておいた。',
       exampleKo: '회의에서 쓸 자료를 복사해 두었다.',
       readingDistractors: ['しりょ', 'じりょう', 'しりよう'],
+      contextExclude: [1213],
     },
     {
       id: 1215, word: '証拠', ruby: '{証拠|しょうこ}', reading: 'しょうこ', meaning: '증거',

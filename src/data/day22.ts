@@ -24,7 +24,7 @@ export const day22: Day = {
       example: 'この{地域|ちいき}では{観光|かんこう}が{主|おも}な[[{産業|さんぎょう}]]だ。',
       exampleKo: '이 지역에서는 관광이 주된 산업이다.',
       readingDistractors: ['さんごう', 'ざんぎょう', 'うみぎょう'],
-      contextExclude: [1065, 1055],
+      contextExclude: [1065, 1055, 1062],
     },
     {
       id: 1053, word: '農業', ruby: '{農業|のうぎょう}', reading: 'のうぎょう', meaning: '농업',
@@ -33,6 +33,7 @@ export const day22: Day = {
       example: '{祖父|そふ}は{田舎|いなか}で{米|こめ}を{作|つく}る[[{農業|のうぎょう}]]をしている。',
       exampleKo: '할아버지는 시골에서 쌀을 짓는 농업을 하고 계신다.',
       readingDistractors: ['のぎょう', 'のうごう', 'どうぎょう'],
+      contextExclude: [1064, 1069],
     },
     {
       id: 1054, word: '工業', ruby: '{工業|こうぎょう}', reading: 'こうぎょう', meaning: '공업',
@@ -41,7 +42,7 @@ export const day22: Day = {
       example: 'この{町|まち}は{車|くるま}の{部品|ぶひん}を{作|つく}る{工場|こうじょう}が{多|おお}く、[[{工業|こうぎょう}]]が{盛|さか}んだ。',
       exampleKo: '이 마을은 자동차 부품 공장이 많아서 공업이 활발하다.',
       readingDistractors: ['くぎょう', 'こうごう', 'ごうぎょう'],
-      contextExclude: [1052],
+      contextExclude: [1052, 1059],
     },
     {
       id: 1055, word: '商業', ruby: '{商業|しょうぎょう}', reading: 'しょうぎょう', meaning: '상업',
@@ -76,6 +77,7 @@ export const day22: Day = {
       example: 'この{店|みせ}は{夜|よる}{十時|じゅうじ}まで[[{営業|えいぎょう}]]している。',
       exampleKo: '이 가게는 밤 10시까지 영업하고 있다.',
       readingDistractors: ['えいごう', 'いとなぎょう', 'えぎょう'],
+      contextExclude: [1069],
     },
     {
       id: 1059, word: '生産', ruby: '{生産|せいさん}', reading: 'せいさん', meaning: '생산',
@@ -165,6 +167,7 @@ export const day22: Day = {
       example: '{雨|あめ}が{降|ふ}ると、{外|そと}での[[{作業|さぎょう}]]ができない。',
       exampleKo: '비가 오면 밖에서의 작업을 할 수 없다.',
       readingDistractors: ['さくぎょう', 'さごう', 'さきょう'],
+      contextExclude: [1070, 1058],
     },
     {
       id: 1070, word: '労働', ruby: '{労働|ろうどう}', reading: 'ろうどう', meaning: '노동',
@@ -199,6 +202,7 @@ export const day22: Day = {
       example: '{来月|らいげつ}から{父|ちち}がこの{会社|かいしゃ}の{社長|しゃちょう}を[[{務|つと}める]]。',
       exampleKo: '다음 달부터 아버지가 이 회사의 사장을 맡는다.',
       readingDistractors: ['むめる', 'つどめる', 'つとむる'],
+      contextExclude: [1078],
     },
     {
       id: 1074, word: '生かす', ruby: '{生|い}かす', reading: 'いかす', meaning: '살리다, 활용하다',
@@ -248,6 +252,7 @@ export const day22: Day = {
       example: '{新|あたら}しい{技術|ぎじゅつ}を[[{生|う}み{出|だ}す]]のは{簡単|かんたん}ではない。',
       exampleKo: '새로운 기술을 만들어 내는 것은 쉽지 않다.',
       readingDistractors: ['せいみだす', 'うみでる', 'なまみだす'],
+      contextExclude: [1074],
     },
     {
       id: 1080, word: '育つ', ruby: '{育|そだ}つ', reading: 'そだつ', meaning: '자라다',
@@ -280,6 +285,7 @@ export const day22: Day = {
       example: '{一人|ひとり}ひとりが{自分|じぶん}の{役割|やくわり}をきちんと[[{果|は}たす]]ことが{大切|たいせつ}だ。',
       exampleKo: '한 사람 한 사람이 자기 역할을 제대로 다하는 것이 중요하다.',
       readingDistractors: ['かたす', 'はだす', 'はてす'],
+      contextExclude: [1073, 1078],
     },
     // ── い형용사 ──────────────────────────────────────────
     {
@@ -288,7 +294,7 @@ export const day22: Day = {
       tip: '忙(바쁠 망). 忙しそう(바빠 보인다).',
       example: '{年末|ねんまつ}はいつも{仕事|しごと}が[[{忙|いそが}しい]]。',
       exampleKo: '연말은 늘 일이 바쁘다.',
-      readingDistractors: ['ぼうしい', 'いそかしい', 'せわしい'],
+      readingDistractors: ['ぼうしい', 'いそかしい', 'ぼうがしい'],
     },
     {
       id: 1085, word: '粘り強い', ruby: '{粘|ねば}り{強|づよ}い', reading: 'ねばりづよい', meaning: '끈기 있다',

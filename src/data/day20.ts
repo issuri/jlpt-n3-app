@@ -16,7 +16,7 @@ export const day20: Day = {
       example: '{祖父|そふ}は{年|とし}をとって、[[{動作|どうさ}]]がゆっくりになった。',
       exampleKo: '할아버지는 나이가 드셔서 동작이 느려지셨다.',
       readingDistractors: ['どうさく', 'どさ', 'うごさ'],
-      contextExclude: [955],
+      contextExclude: [955, 954, 966],
     },
     {
       id: 952, word: '姿勢', ruby: '{姿勢|しせい}', reading: 'しせい', meaning: '자세',
@@ -41,6 +41,7 @@ export const day20: Day = {
       example: '{言葉|ことば}より[[{行動|こうどう}]]で{気持|きも}ちを{示|しめ}したい。',
       exampleKo: '말보다 행동으로 마음을 보여 주고 싶다.',
       readingDistractors: ['ぎょうどう', 'こうど', 'いきどう'],
+      contextExclude: [951, 955, 968],
     },
     {
       id: 955, word: '動き', ruby: '{動|うご}き', reading: 'うごき', meaning: '움직임',
@@ -49,7 +50,7 @@ export const day20: Day = {
       example: 'あのサッカー{選手|せんしゅ}は[[{動|うご}き]]がとても{速|はや}い。',
       exampleKo: '저 축구 선수는 움직임이 무척 빠르다.',
       readingDistractors: ['どうき', 'うごぎ', 'うこき'],
-      contextExclude: [951],
+      contextExclude: [951, 954],
     },
     {
       id: 956, word: '足元', ruby: '{足元|あしもと}', reading: 'あしもと', meaning: '발밑',
@@ -66,6 +67,7 @@ export const day20: Day = {
       example: '{料理|りょうり}をしていて、{包丁|ほうちょう}で[[{指|ゆび}]]を{切|き}ってしまった。',
       exampleKo: '요리를 하다가 칼에 손가락을 베어 버렸다.',
       readingDistractors: ['し', 'ゆひ', 'つめ'],
+      contextExclude: [962],
     },
     {
       id: 958, word: '肩', ruby: '{肩|かた}', reading: 'かた', meaning: '어깨',
@@ -91,6 +93,7 @@ export const day20: Day = {
       example: 'キリンはとても[[{首|くび}]]が{長|なが}い。',
       exampleKo: '기린은 목이 무척 길다.',
       readingDistractors: ['しゅ', 'くぴ', 'のど'],
+      contextExclude: [970],
     },
     {
       id: 961, word: '胸', ruby: '{胸|むね}', reading: 'むね', meaning: '가슴',
@@ -98,7 +101,7 @@ export const day20: Day = {
       tip: '胸がどきどきする(가슴이 두근거리다).',
       example: '{発表|はっぴょう}の{前|まえ}は、{緊張|きんちょう}で[[{胸|むね}]]がどきどきする。',
       exampleKo: '발표 전에는 긴장해서 가슴이 두근거린다.',
-      readingDistractors: ['きょう', 'むな', 'むぬ'],
+      readingDistractors: ['きょう', 'むめ', 'むぬ'],
     },
     {
       id: 962, word: '爪', ruby: '{爪|つめ}', reading: 'つめ', meaning: '손톱, 발톱',
@@ -139,6 +142,7 @@ export const day20: Day = {
       example: '{急|きゅう}に{走|はし}ったので、[[{息|いき}]]が{苦|くる}しい。',
       exampleKo: '갑자기 달려서 숨이 차다.',
       readingDistractors: ['そく', 'いぎ', 'ゆき'],
+      contextExclude: [961],
     },
     {
       id: 967, word: '拍手', ruby: '{拍手|はくしゅ}', reading: 'はくしゅ', meaning: '박수',
@@ -155,6 +159,7 @@ export const day20: Day = {
       example: '{試合|しあい}のあと、{二人|ふたり}は{笑顔|えがお}で[[{握手|あくしゅ}]]した。',
       exampleKo: '시합 후 두 사람은 웃으며 악수했다.',
       readingDistractors: ['にぎしゅ', 'あくて', 'あっしゅ'],
+      contextExclude: [967],
     },
     {
       id: 969, word: '背', ruby: '{背|せ}', reading: 'せ', meaning: '키, 등',
@@ -162,7 +167,7 @@ export const day20: Day = {
       tip: '背が高い(키가 크다). 背中(せなか, 등)의 背.',
       example: '{弟|おとうと}はいつの{間|ま}にか{私|わたし}より[[{背|せ}]]が{高|たか}くなった。',
       exampleKo: '남동생은 어느새 나보다 키가 커졌다.',
-      readingDistractors: ['はい', 'ぜ', 'せい'],
+      readingDistractors: ['はい', 'ぜ', 'そ'],
     },
     {
       id: 970, word: '手足', ruby: '{手足|てあし}', reading: 'てあし', meaning: '손발',
@@ -171,7 +176,7 @@ export const day20: Day = {
       example: '{冬|ふゆ}は[[{手足|てあし}]]が{冷|つめ}たくなって、なかなか{眠|ねむ}れない。',
       exampleKo: '겨울에는 손발이 차가워져서 좀처럼 잠들 수 없다.',
       readingDistractors: ['しゅそく', 'てそく', 'てあじ'],
-      contextExclude: [957],
+      contextExclude: [957, 956, 963],
     },
     // ── 동사 ──────────────────────────────────────────
     {
@@ -205,8 +210,8 @@ export const day20: Day = {
       id: 974, word: '抱える', ruby: '{抱|かか}える', reading: 'かかえる', meaning: '안다, 껴안다, 떠안다',
       pos: '동사 / 타동사', posGroup: 'verb',
       tip: '荷物を抱える(짐을 안다), 問題を抱える(문제를 안다).',
-      example: '{彼|かれ}はたくさんの{荷物|にもつ}を{両手|りょうて}に[[{抱|かか}える]]ようにして{帰|かえ}ってきた。',
-      exampleKo: '그는 많은 짐을 양손에 안듯이 하고 돌아왔다.',
+      example: '{多|おお}くの{悩|なや}みを{一人|ひとり}で[[{抱|かか}える]]のはよくない。',
+      exampleKo: '많은 고민을 혼자 떠안는 것은 좋지 않다.',
       readingDistractors: ['ほうえる', 'だける', 'かがえる'],
     },
     {

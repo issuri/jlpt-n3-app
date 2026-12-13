@@ -16,6 +16,7 @@ export const day7: Day = {
       example: 'この{町|まち}は[[{交通|こうつう}]]が{便利|べんり}だ。',
       exampleKo: '이 동네는 교통이 편리하다.',
       readingDistractors: ['こうづう', 'こつう', 'きょうつう'],
+      contextExclude: [305, 306],
     },
     {
       id: 302, word: '事故', ruby: '{事故|じこ}', reading: 'じこ', meaning: '사고',
@@ -101,7 +102,7 @@ export const day7: Day = {
       example: '{飛行機|ひこうき}は{午前|ごぜん}{十時|じゅうじ}に[[{出発|しゅっぱつ}]]する。',
       exampleKo: '비행기는 오전 10시에 출발한다.',
       readingDistractors: ['しゅつはつ', 'しゅっぱち', 'でぱつ'],
-      contextExclude: [312],
+      contextExclude: [312, 317],
     },
     {
       id: 312, word: '到着', ruby: '{到着|とうちゃく}', reading: 'とうちゃく', meaning: '도착',
@@ -135,7 +136,7 @@ export const day7: Day = {
       example: '[[{宿泊|しゅくはく}]]するホテルを{駅|えき}の{近|ちか}くで{探|さが}した。',
       exampleKo: '숙박할 호텔을 역 근처에서 찾았다.',
       readingDistractors: ['しゅくぱく', 'やどはく', 'しゅっぱく'],
-      contextExclude: [317],
+      contextExclude: [317, 312],
     },
     {
       id: 316, word: 'お土産', ruby: 'お{土産|みやげ}', reading: 'おみやげ', meaning: '(여행) 선물, 기념품',

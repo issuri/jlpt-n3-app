@@ -32,7 +32,7 @@ export const day9: Day = {
       example: '{日本|にほん}の{夏|なつ}は[[{湿度|しつど}]]が{高|たか}い。',
       exampleKo: '일본의 여름은 습도가 높다.',
       readingDistractors: ['しっど', 'しつと', 'じつど'],
-      contextExclude: [402],
+      contextExclude: [402, 416],
     },
     {
       id: 404, word: '台風', ruby: '{台風|たいふう}', reading: 'たいふう', meaning: '태풍',
@@ -41,7 +41,7 @@ export const day9: Day = {
       example: '[[{台風|たいふう}]]が{近|ちか}づいているので、{外|そと}に{出|で}ないでください。',
       exampleKo: '태풍이 다가오고 있으니 밖에 나가지 마세요.',
       readingDistractors: ['だいふう', 'たいかぜ', 'たいふ'],
-      contextExclude: [406],
+      contextExclude: [406, 407],
     },
     {
       id: 405, word: '地震', ruby: '{地震|じしん}', reading: 'じしん', meaning: '지진',
@@ -50,7 +50,7 @@ export const day9: Day = {
       example: '{昨夜|ゆうべ}、{大|おお}きな[[{地震|じしん}]]があって{家|いえ}が{揺|ゆ}れた。',
       exampleKo: '어젯밤 큰 지진이 있어서 집이 흔들렸다.',
       readingDistractors: ['ちしん', 'じじん', 'じしい'],
-      contextExclude: [404],
+      contextExclude: [404, 406],
     },
     {
       id: 406, word: '雷', ruby: '{雷|かみなり}', reading: 'かみなり', meaning: '천둥, 번개',
@@ -83,6 +83,7 @@ export const day9: Day = {
       example: 'この{村|むら}は[[{自然|しぜん}]]が{豊|ゆた}かだ。',
       exampleKo: '이 마을은 자연이 풍부하다.',
       readingDistractors: ['じぜん', 'しねん', 'しせん'],
+      contextExclude: [411, 418],
     },
     {
       id: 410, word: '環境', ruby: '{環境|かんきょう}', reading: 'かんきょう', meaning: '환경',
@@ -100,6 +101,7 @@ export const day9: Day = {
       example: '[[{森|もり}]]の{中|なか}を{散歩|さんぽ}するのが{好|す}きだ。',
       exampleKo: '숲속을 산책하는 것을 좋아한다.',
       readingDistractors: ['しん', 'もく', 'はやし'],
+      contextExclude: [409],
     },
     {
       id: 412, word: '島', ruby: '{島|しま}', reading: 'しま', meaning: '섬',
@@ -148,6 +150,7 @@ export const day9: Day = {
       example: '{台風|たいふう}で{大|おお}きな[[{被害|ひがい}]]が{出|で}た。',
       exampleKo: '태풍으로 큰 피해가 났다.',
       readingDistractors: ['ひかい', 'ひがえ', 'びがい'],
+      contextExclude: [413],
     },
     {
       id: 418, word: '植物', ruby: '{植物|しょくぶつ}', reading: 'しょくぶつ', meaning: '식물',
@@ -188,8 +191,8 @@ export const day9: Day = {
       id: 422, word: '濡れる', ruby: '{濡|ぬ}れる', reading: 'ぬれる', meaning: '젖다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '자동사. 타동사는 濡らす(ぬらす). 반대는 乾く.',
-      example: '{傘|かさ}を{忘|わす}れたので、{雨|あめ}で{服|ふく}が[[{濡|ぬ}れる]]。',
-      exampleKo: '우산을 잊어서 비에 옷이 젖는다.',
+      example: '{傘|かさ}がないと、{雨|あめ}で{服|ふく}が[[{濡|ぬ}れる]]。',
+      exampleKo: '우산이 없으면 비에 옷이 젖는다.',
       readingDistractors: ['じゅれる', 'ぬられる', 'なれる'],
     },
     {

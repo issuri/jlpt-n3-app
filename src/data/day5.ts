@@ -85,6 +85,7 @@ export const day5: Day = {
       example: '{映画|えいが}を{見|み}て[[{涙|なみだ}]]が{出|で}た。',
       exampleKo: '영화를 보고 눈물이 났다.',
       readingDistractors: ['るい', 'なみた', 'なだ'],
+      contextExclude: [205, 213],
     },
     {
       id: 210, word: '夢', ruby: '{夢|ゆめ}', reading: 'ゆめ', meaning: '꿈',
@@ -152,7 +153,7 @@ export const day5: Day = {
       example: '{店員|てんいん}の[[{態度|たいど}]]が{悪|わる}くて{嫌|いや}な{気分|きぶん}になった。',
       exampleKo: '점원의 태도가 나빠서 기분이 상했다.',
       readingDistractors: ['たいどう', 'だいど', 'たいと'],
-      contextExclude: [203],
+      contextExclude: [203, 201],
     },
     {
       id: 218, word: '秘密', ruby: '{秘密|ひみつ}', reading: 'ひみつ', meaning: '비밀',
@@ -181,7 +182,7 @@ export const day5: Day = {
       example: '{友|とも}だちが{引|ひ}っ{越|こ}すと{聞|き}いたら、{子|こ}どもたちは[[{悲|かな}しむ]]だろう。',
       exampleKo: '친구가 이사 간다는 말을 들으면 아이들은 슬퍼할 것이다.',
       readingDistractors: ['ひしむ', 'かなじむ', 'かなしぶ'],
-      contextExclude: [222, 223],
+      contextExclude: [222, 223, 221],
     },
     {
       id: 221, word: '怒る', ruby: '{怒|おこ}る', reading: 'おこる', meaning: '화내다',
@@ -208,6 +209,7 @@ export const day5: Day = {
       example: '{赤|あか}ちゃんはお{腹|なか}がすくと[[{泣|な}く]]。',
       exampleKo: '아기는 배가 고프면 운다.',
       readingDistractors: ['きゅうく', 'なぐ', 'ねく'],
+      contextExclude: [221],
     },
     {
       id: 224, word: '褒める', ruby: '{褒|ほ}める', reading: 'ほめる', meaning: '칭찬하다',
@@ -216,7 +218,7 @@ export const day5: Day = {
       example: '{先生|せんせい}は{生徒|せいと}をよく[[{褒|ほ}める]]。',
       exampleKo: '선생님은 학생을 자주 칭찬한다.',
       readingDistractors: ['ほうめる', 'ぼめる', 'ほまる'],
-      contextExclude: [225, 227],
+      contextExclude: [225, 227, 228],
     },
     {
       id: 225, word: '叱る', ruby: '{叱|しか}る', reading: 'しかる', meaning: '꾸짖다, 혼내다',
@@ -337,7 +339,7 @@ export const day5: Day = {
       example: '{娘|むすめ}は[[{素直|すなお}]]で、{人|ひと}の{話|はなし}をよく{聞|き}く。',
       exampleKo: '딸은 순해서 남의 말을 잘 듣는다.',
       contextDistractors: [241, 188, 389],
-      readingDistractors: ['そなお', 'すじき', 'すなほ'],
+      readingDistractors: ['そなお', 'すじき', 'すなう'],
       contextExclude: [239, 240],
     },
     {

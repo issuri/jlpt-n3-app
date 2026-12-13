@@ -24,7 +24,7 @@ export const day17: Day = {
       example: '{日本|にほん}の[[{技術|ぎじゅつ}]]は{世界|せかい}で{高|たか}く{評価|ひょうか}されている。',
       exampleKo: '일본의 기술은 세계에서 높이 평가받고 있다.',
       readingDistractors: ['ぎじつ', 'きじゅつ', 'ぎしゅつ'],
-      contextExclude: [815],
+      contextExclude: [815, 801, 814, 817],
     },
     {
       id: 803, word: '画面', ruby: '{画面|がめん}', reading: 'がめん', meaning: '화면',
@@ -49,7 +49,7 @@ export const day17: Day = {
       example: '{時計|とけい}の[[{電池|でんち}]]が{切|き}れて、{止|と}まってしまった。',
       exampleKo: '시계 건전지가 다 돼서 멈춰 버렸다.',
       readingDistractors: ['でんいけ', 'てんち', 'でんじ'],
-      contextExclude: [804],
+      contextExclude: [804, 806],
     },
     {
       id: 806, word: '充電', ruby: '{充電|じゅうでん}', reading: 'じゅうでん', meaning: '충전',
@@ -66,7 +66,7 @@ export const day17: Day = {
       example: 'この{機械|きかい}は[[{操作|そうさ}]]が{簡単|かんたん}で、{誰|だれ}でも{使|つか}える。',
       exampleKo: '이 기계는 조작이 간단해서 누구나 쓸 수 있다.',
       readingDistractors: ['そうさく', 'そさ', 'しょうさ'],
-      contextExclude: [808],
+      contextExclude: [808, 816, 811],
     },
     {
       id: 808, word: '設定', ruby: '{設定|せってい}', reading: 'せってい', meaning: '설정',
@@ -100,6 +100,7 @@ export const day17: Day = {
       example: 'ここにパスワードを[[{入力|にゅうりょく}]]してください。',
       exampleKo: '여기에 비밀번호를 입력해 주세요.',
       readingDistractors: ['にゅうりき', 'いりりょく', 'にゅりょく'],
+      contextExclude: [808, 809],
     },
     {
       id: 812, word: '故障', ruby: '{故障|こしょう}', reading: 'こしょう', meaning: '고장',
@@ -132,7 +133,7 @@ export const day17: Day = {
       example: 'この{会社|かいしゃ}の[[{製品|せいひん}]]は{値段|ねだん}が{高|たか}いが{丈夫|じょうぶ}だ。',
       exampleKo: '이 회사 제품은 가격이 비싸지만 튼튼하다.',
       readingDistractors: ['せいしな', 'せいびん', 'ぜいひん'],
-      contextExclude: [802],
+      contextExclude: [802, 801, 817],
     },
     {
       id: 816, word: '機能', ruby: '{機能|きのう}', reading: 'きのう', meaning: '기능',
@@ -197,8 +198,8 @@ export const day17: Day = {
       id: 823, word: '繋がる', ruby: '{繋|つな}がる', reading: 'つながる', meaning: '연결되다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '電話が繋がる(전화가 연결되다). 타동사는 繋ぐ.',
-      example: '{何度|なんど}かけても、{電話|でんわ}がなかなか[[{繋|つな}がる]]ことはなかった。',
-      exampleKo: '몇 번을 걸어도 전화가 좀처럼 연결되지 않았다.',
+      example: 'この{部屋|へや}は{電波|でんぱ}が{弱|よわ}くて、{電話|でんわ}が[[{繋|つな}がる]]まで{時間|じかん}がかかる。',
+      exampleKo: '이 방은 전파가 약해서 전화가 연결될 때까지 시간이 걸린다.',
       readingDistractors: ['つながう', 'けいがる', 'つなかる'],
     },
     {
@@ -272,7 +273,7 @@ export const day17: Day = {
       tip: 'キーボードを打つ(키보드를 치다), 頭を打つ(머리를 부딪치다).',
       example: '{姉|あね}はキーボードで{文字|もじ}を[[{打|う}つ]]のがとても{速|はや}い。',
       exampleKo: '언니는 키보드로 글자를 치는 게 무척 빠르다.',
-      readingDistractors: ['だつ', 'うづ', 'ぶつ'],
+      readingDistractors: ['だつ', 'うづ', 'うちる'],
     },
     {
       id: 833, word: '保つ', ruby: '{保|たも}つ', reading: 'たもつ', meaning: '유지하다',
@@ -307,7 +308,7 @@ export const day17: Day = {
       tip: '↔ 重い. 軽い食事(가벼운 식사)처럼도 써요.',
       example: 'このノートパソコンはとても[[{軽|かる}い]]ので、{片手|かたて}で{持|も}てる。',
       exampleKo: '이 노트북은 무척 가벼워서 한 손으로 들 수 있다.',
-      readingDistractors: ['けいい', 'かろい', 'がるい'],
+      readingDistractors: ['けいい', 'けるい', 'がるい'],
     },
     {
       id: 837, word: '分厚い', ruby: '{分厚|ぶあつ}い', reading: 'ぶあつい', meaning: '두툼하다',

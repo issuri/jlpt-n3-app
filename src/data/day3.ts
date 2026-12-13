@@ -120,7 +120,7 @@ export const day3: Day = {
       example: '{事故|じこ}の[[{原因|げんいん}]]を{調|しら}べている。',
       exampleKo: '사고 원인을 조사하고 있다.',
       readingDistractors: ['げんにん', 'がんいん', 'けんいん'],
-      contextExclude: [112],
+      contextExclude: [112, 104],
     },
     {
       id: 114, word: '能力', ruby: '{能力|のうりょく}', reading: 'のうりょく', meaning: '능력',
@@ -365,7 +365,7 @@ export const day3: Day = {
       tip: '十分을 じゅっぷん으로 읽으면 "10분". 충분하다는 じゅうぶん.',
       example: '{準備|じゅんび}の{時間|じかん}は[[{十分|じゅうぶん}]]ある。',
       exampleKo: '준비 시간은 충분히 있다.',
-      readingDistractors: ['じゅぶん', 'じゅうふん', 'とおぶん'],
+      readingDistractors: ['じゅぶん', 'じゅうぶ', 'とおぶん'],
     },
 
     // ── 부사 ──────────────────────────────────────────

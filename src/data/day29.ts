@@ -16,7 +16,7 @@ export const day29: Day = {
       example: '{話|はな}し{合|あ}いで、やっと{問題|もんだい}を[[{解決|かいけつ}]]した。',
       exampleKo: '의논으로 겨우 문제를 해결했다.',
       readingDistractors: ['かいけっ', 'げけつ', 'かいげつ'],
-      contextExclude: [1414],
+      contextExclude: [1414, 1410, 1418, 1409],
     },
     {
       id: 1402, word: '対策', ruby: '{対策|たいさく}', reading: 'たいさく', meaning: '대책',
@@ -25,7 +25,7 @@ export const day29: Day = {
       example: '{地震|じしん}に{備|そな}えて、{家族|かぞく}で[[{対策|たいさく}]]を{考|かんが}えた。',
       exampleKo: '지진에 대비해서 가족끼리 대책을 생각했다.',
       readingDistractors: ['たいざく', 'ついさく', 'だいさく'],
-      contextExclude: [1417],
+      contextExclude: [1417, 1413, 1403],
     },
     {
       id: 1403, word: '手段', ruby: '{手段|しゅだん}', reading: 'しゅだん', meaning: '수단',
@@ -91,6 +91,7 @@ export const day29: Day = {
       example: '{健康|けんこう}のために、{生活|せいかつ}{習慣|しゅうかん}を[[{改善|かいぜん}]]したい。',
       exampleKo: '건강을 위해 생활 습관을 개선하고 싶다.',
       readingDistractors: ['かいせん', 'かいよし', 'がいぜん'],
+      contextExclude: [1418],
     },
     {
       id: 1411, word: '努力', ruby: '{努力|どりょく}', reading: 'どりょく', meaning: '노력',
@@ -124,6 +125,7 @@ export const day29: Day = {
       example: '{大量|たいりょう}のゴミの[[{処理|しょり}]]に{困|こま}っている。',
       exampleKo: '대량의 쓰레기 처리에 곤란을 겪고 있다.',
       readingDistractors: ['しょうり', 'ところり', 'じょり'],
+      contextExclude: [1402],
     },
     {
       id: 1415, word: '混乱', ruby: '{混乱|こんらん}', reading: 'こんらん', meaning: '혼란',
@@ -149,6 +151,7 @@ export const day29: Day = {
       example: '{事故|じこ}[[{防止|ぼうし}]]のために、{学校|がっこう}の{前|まえ}ではスピードを{落|お}とす。',
       exampleKo: '사고 방지를 위해 학교 앞에서는 속도를 줄인다.',
       readingDistractors: ['ほうし', 'ぼうじ', 'ふせし'],
+      contextExclude: [1402],
     },
     {
       id: 1418, word: '修正', ruby: '{修正|しゅうせい}', reading: 'しゅうせい', meaning: '수정',
@@ -230,6 +233,7 @@ export const day29: Day = {
       example: '{試験|しけん}に{落|お}ちても、そんなに[[{落|お}ち{込|こ}む]]ことはないよ。',
       exampleKo: '시험에 떨어져도 그렇게 침울해할 것 없어.',
       readingDistractors: ['おちごむ', 'らっこむ', 'おとしこむ'],
+      contextExclude: [1431],
     },
     {
       id: 1428, word: '取り戻す', ruby: '{取|と}り{戻|もど}す', reading: 'とりもどす', meaning: '되찾다',
@@ -259,8 +263,8 @@ export const day29: Day = {
       id: 1431, word: '困る', ruby: '{困|こま}る', reading: 'こまる', meaning: '곤란하다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '困った(곤란하다). お困りですか(곤란하신가요?).',
-      example: '{財布|さいふ}を{忘|わす}れて、お{金|かね}が{払|はら}えないと[[{困|こま}る]]。',
-      exampleKo: '지갑을 두고 와서 돈을 못 내면 곤란하다.',
+      example: '{雨|あめ}の{日|ひ}に{傘|かさ}がないと[[{困|こま}る]]。',
+      exampleKo: '비 오는 날에 우산이 없으면 곤란하다.',
       readingDistractors: ['こんる', 'こまう', 'ごまる'],
       contextExclude: [1427],
     },
@@ -268,8 +272,8 @@ export const day29: Day = {
       id: 1432, word: '解ける', ruby: '{解|と}ける', reading: 'とける', meaning: '풀리다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '問題が解ける(문제가 풀리다), 誤解が解ける. 타동사는 解く.',
-      example: '{三時間|さんじかん}{考|かんが}えて、やっと{問題|もんだい}が[[{解|と}ける]]。',
-      exampleKo: '세 시간 생각해서 겨우 문제가 풀린다.',
+      example: 'ヒントがあれば、この{問題|もんだい}はすぐ[[{解|と}ける]]。',
+      exampleKo: '힌트가 있으면 이 문제는 금방 풀린다.',
       readingDistractors: ['かいける', 'とく', 'どける'],
       contextExclude: [1433],
     },

@@ -16,6 +16,7 @@ export const day6: Day = {
       example: '[[{健康|けんこう}]]のために、{毎日|まいにち}{歩|ある}いている。',
       exampleKo: '건강을 위해 매일 걷고 있다.',
       readingDistractors: ['けんご', 'けんこ', 'げんこう'],
+      contextExclude: [252],
     },
     {
       id: 252, word: '体重', ruby: '{体重|たいじゅう}', reading: 'たいじゅう', meaning: '체중, 몸무게',
@@ -32,7 +33,7 @@ export const day6: Day = {
       example: '{風邪|かぜ}をひいて[[{熱|ねつ}]]が{出|で}た。',
       exampleKo: '감기에 걸려서 열이 났다.',
       readingDistractors: ['ねち', 'あつ', 'ねっ'],
-      contextExclude: [254],
+      contextExclude: [254, 256],
     },
     {
       id: 254, word: '咳', ruby: '{咳|せき}', reading: 'せき', meaning: '기침',
@@ -50,6 +51,7 @@ export const day6: Day = {
       example: 'サッカーの{試合|しあい}で{足|あし}に[[{怪我|けが}]]をした。',
       exampleKo: '축구 시합에서 다리를 다쳤다.',
       readingDistractors: ['かいが', 'けか', 'かいわ'],
+      contextExclude: [259, 258],
     },
     {
       id: 256, word: '症状', ruby: '{症状|しょうじょう}', reading: 'しょうじょう', meaning: '증상',
@@ -58,7 +60,7 @@ export const day6: Day = {
       example: '{風邪|かぜ}の[[{症状|しょうじょう}]]が{出|で}たら、{早|はや}めに{休|やす}んでください。',
       exampleKo: '감기 증상이 나타나면 일찌감치 쉬세요.',
       readingDistractors: ['しょじょう', 'しょうぞう', 'せいじょう'],
-      contextExclude: [253],
+      contextExclude: [253, 254, 267],
     },
     {
       id: 257, word: '治療', ruby: '{治療|ちりょう}', reading: 'ちりょう', meaning: '치료',
@@ -119,6 +121,7 @@ export const day6: Day = {
       example: '{山|やま}の{上|うえ}は{空気|くうき}が{薄|うす}くて、[[{呼吸|こきゅう}]]が{苦|くる}しい。',
       exampleKo: '산 위는 공기가 희박해서 숨쉬기가 힘들다.',
       readingDistractors: ['こうきゅう', 'こきゅ', 'よきゅう'],
+      contextExclude: [254],
     },
     {
       id: 264, word: '骨', ruby: '{骨|ほね}', reading: 'ほね', meaning: '뼈',
@@ -135,7 +138,7 @@ export const day6: Day = {
       example: '{重|おも}い{物|もの}を{持|も}って[[{腰|こし}]]が{痛|いた}くなった。',
       exampleKo: '무거운 물건을 들어서 허리가 아파졌다.',
       readingDistractors: ['よう', 'こじ', 'こす'],
-      contextExclude: [266],
+      contextExclude: [266, 264],
     },
     {
       id: 266, word: '背中', ruby: '{背中|せなか}', reading: 'せなか', meaning: '등',
@@ -152,7 +155,7 @@ export const day6: Day = {
       example: '{昨日|きのう}から[[{頭痛|ずつう}]]がひどくて{薬|くすり}を{飲|の}んだ。',
       exampleKo: '어제부터 두통이 심해서 약을 먹었다.',
       readingDistractors: ['あたまいた', 'とうつう', 'ずうつう'],
-      contextExclude: [253, 254],
+      contextExclude: [253, 254, 256, 255],
     },
     {
       id: 268, word: '具合', ruby: '{具合|ぐあい}', reading: 'ぐあい', meaning: '(몸) 상태, 컨디션',
