@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+@import '@fontsource/zen-old-mincho/500.css';
+@import '@fontsource/zen-old-mincho/700.css';
+
+@theme {
+  --color-paper: #f3f1ec;
+  --color-paper-deep: #ebe8e1;
+  --color-card: #ffffff;
+  --color-ink: #1f2235;
+  --color-mute: #6b6f80;
+  --color-faint: #9a9caa;
+  --color-line: #e3e0d8;
+  --color-ai: #2d3a8c;
+  --color-ai-deep: #222c6e;
+  --color-ai-soft: #eceef7;
+  --color-ok: #0e8a62;
+  --color-ok-soft: #e7f4ee;
+  --color-ng: #c2394f;
+  --color-ng-soft: #fbecef;
+
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+    'Malgun Gothic', system-ui, sans-serif;
+  --font-jp: 'Zen Old Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'YuMincho', 'Noto Serif JP', serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    min-height: 100dvh;
+    word-break: keep-all;
+  }
+  button {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  button:disabled {
+    cursor: default;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ai);
+    outline-offset: 2px;
+  }
+}
+
+/* 후리가나: 공간은 항상 확보해 두고 보이기만 토글해서 글자가 흔들리지 않게 */
+ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+rt {
+  font-family: var(--font-sans);
+  font-size: 0.48em;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--color-ai);
+  transition: opacity 120ms ease;
+}
+.furi-off rt {
+  opacity: 0;
+}
+
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top), 0px);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.anim-in {
+  animation: card-in 180ms ease-out;
+}
