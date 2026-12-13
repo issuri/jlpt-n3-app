@@ -1,4 +1,4 @@
-import { ALL_WORDS, type Word } from '../data'
+import { ALL_WORDS, dayOf, getWord, type Word } from '../data'
 
 export type QType = 'reading' | 'meaning' | 'context'
 
@@ -38,11 +38,20 @@ export function shuffle<T>(arr: readonly T[]): T[] {
 
 const canReading = (w: Word) => !!w.readingDistractors
 
+/**
+ * 오답 후보 순서: 같은 회차·같은 품사 → 다른 회차·같은 품사 → 다른 품사.
+ * 같은 회차를 먼저 쓰는 이유: contextExclude 로 "빈칸에 넣어도 말이 되는 단어"를
+ * 회차 안에서 관리하고, 비슷한 뜻의 단어가 한 회차 안에서는 겹치지 않게 구성했기 때문.
+ */
 function pickDistractorWords(w: Word, exclude: number[] = []): Word[] {
   const banned = new Set([w.id, ...exclude])
-  const same = shuffle(ALL_WORDS.filter((x) => x.posGroup === w.posGroup && !banned.has(x.id)))
-  const rest = shuffle(ALL_WORDS.filter((x) => x.posGroup !== w.posGroup && !banned.has(x.id)))
-  return [...same, ...rest]
+  const ok = (x: Word) => !banned.has(x.id)
+  const dayWords = dayOf(w.id).words
+  const sameDay = new Set(dayWords.map((x) => x.id))
+  const tier1 = shuffle(dayWords.filter((x) => ok(x) && x.posGroup === w.posGroup))
+  const tier2 = shuffle(ALL_WORDS.filter((x) => ok(x) && x.posGroup === w.posGroup && !sameDay.has(x.id)))
+  const tier3 = shuffle(ALL_WORDS.filter((x) => ok(x) && x.posGroup !== w.posGroup))
+  return [...tier1, ...tier2, ...tier3]
 }
 
 function withAnswer(correct: Option, wrong: Option[]): Pick<Question, 'options' | 'answer'> {
@@ -57,7 +66,8 @@ export function buildQuestion(w: Word, type: QType): Question {
   }
   if (type === 'context') {
     const correct = { text: w.ruby, jp: true }
-    const wrong = pickDistractorWords(w, w.contextExclude)
+    const fixed = (w.contextDistractors ?? []).map(getWord).filter((x): x is Word => !!x)
+    const wrong = (fixed.length === 3 ? fixed : pickDistractorWords(w, w.contextExclude))
       .filter((x) => x.word !== w.word)
       .map((x) => ({ text: x.ruby, jp: true }))
     return { word: w, type, ...withAnswer(correct, wrong) }

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import type { Day } from '../data'
 import { isStore, type Store } from '../lib/storage'
+import { CourseMap } from './CourseMap'
 import { Button, Card } from './ui'
 
 const COUNTS = [10, 20, 50] as const
@@ -8,7 +9,7 @@ const COUNTS = [10, 20, 50] as const
 export function Home({
   day,
   store,
-  dayPicker,
+  onSelectDay,
   onCount,
   onStart,
   onCards,
@@ -18,7 +19,7 @@ export function Home({
 }: {
   day: Day
   store: Store
-  dayPicker: React.ReactNode
+  onSelectDay: (day: number) => void
   onCount: (c: 10 | 20 | 50) => void
   onStart: () => void
   onCards: () => void
@@ -57,7 +58,9 @@ export function Home({
 
   return (
     <div className="space-y-4">
-      {/* 오늘의 Day: 50단어 지도 */}
+      <CourseMap store={store} current={day.day} onSelect={onSelectDay} />
+
+      {/* 선택한 Day: 50단어 지도 */}
       <Card className="overflow-hidden">
         <div className="flex flex-wrap items-start justify-between gap-3 px-5 pt-5 sm:px-7 sm:pt-6">
           <div>
@@ -68,7 +71,6 @@ export function Home({
               {day.title}, {day.words.length}단어 (No.{day.words[0].id}~{day.words[day.words.length - 1].id})
             </p>
           </div>
-          {dayPicker}
         </div>
 
         <ul className="mt-4 flex flex-wrap gap-x-3.5 gap-y-1 px-5 pb-5 font-jp text-[17px] leading-[1.9] sm:px-7" aria-label="이번 회차 단어">

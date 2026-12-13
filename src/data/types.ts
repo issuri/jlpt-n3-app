@@ -32,6 +32,11 @@ export interface Word {
   readingDistractors?: [string, string, string]
   /** 문맥 문제에서 빈칸에 들어가도 말이 되는 단어 id (오답 보기에서 제외) */
   contextExclude?: number[]
+  /**
+   * 문맥 문제 오답 보기를 직접 지정 (다른 회차 단어도 가능).
+   * 같은 회차·같은 품사 후보가 3개 미만일 때 엉뚱하게 정답이 되는 보기를 막기 위해 씁니다.
+   */
+  contextDistractors?: [number, number, number]
 }
 
 export interface Day {

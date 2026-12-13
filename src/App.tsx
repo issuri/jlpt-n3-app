@@ -191,7 +191,7 @@ export default function App() {
           <Home
             day={day}
             store={store}
-            dayPicker={dayPicker}
+            onSelectDay={(n) => update((s) => ({ ...s, settings: { ...s.settings, day: n } }))}
             onCount={(c) => update((s) => ({ ...s, settings: { ...s.settings, count: c } }))}
             onStart={startDay}
             onCards={() => setTab('cards')}
