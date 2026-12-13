@@ -361,6 +361,8 @@ export const day11: Day = {
       tip: '예상보다 훨씬 이전에 이미 끝났다는 느낌. とっくに〜た.',
       example: '{電車|でんしゃ}は[[とっくに]]{出|で}てしまった。',
       exampleKo: '전철은 벌써 떠나 버렸다.',
+      contextExclude: [545, 543],
+      contextDistractors: [592, 1343, 1344],
     },
     {
       id: 543, word: 'いつの間にか', ruby: 'いつの{間|ま}にか', reading: 'いつのまにか', meaning: '어느새',
@@ -369,6 +371,7 @@ export const day11: Day = {
       example: '{本|ほん}を{読|よ}んでいたら、[[いつの{間|ま}にか]]{外|そと}が{暗|くら}くなっていた。',
       exampleKo: '책을 읽고 있었더니 어느새 밖이 어두워져 있었다.',
       readingDistractors: ['いつのあいだにか', 'いつのかんにか', 'いつのまにが'],
+      contextExclude: [545],
     },
     {
       id: 544, word: '前もって', ruby: '{前|まえ}もって', reading: 'まえもって', meaning: '미리, 사전에',

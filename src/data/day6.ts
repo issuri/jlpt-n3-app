@@ -300,6 +300,7 @@ export const day6: Day = {
       tip: '몸이 무겁고 기운이 없을 때. 風邪で体がだるい.',
       example: '{熱|ねつ}があるのか、{体|からだ}が[[だるい]]。',
       exampleKo: '열이 있는지 몸이 나른하다.',
+      contextExclude: [283],
     },
     {
       id: 285, word: '苦い', ruby: '{苦|にが}い', reading: 'にがい', meaning: '쓰다',
@@ -369,6 +370,7 @@ export const day6: Day = {
       tip: 'ぐっすり眠る(푹 자다)로 짝지어 외우세요.',
       example: '{昨夜|ゆうべ}は[[ぐっすり]]{眠|ねむ}れた。',
       exampleKo: '어젯밤에는 푹 잘 수 있었다.',
+      contextExclude: [294],
     },
     {
       id: 293, word: 'すっきり', ruby: 'すっきり', reading: 'すっきり', meaning: '상쾌하게, 개운하게',
@@ -383,6 +385,7 @@ export const day6: Day = {
       tip: '짧은 "잠시"와 꽤 긴 "한동안" 모두 써요. しばらくですね = 오랜만이네요.',
       example: '[[しばらく]]{休|やす}めば、よくなるでしょう。',
       exampleKo: '당분간 쉬면 좋아질 거예요.',
+      contextExclude: [292],
     },
     {
       id: 295, word: '次第に', ruby: '{次第|しだい}に', reading: 'しだいに', meaning: '점차, 차츰',

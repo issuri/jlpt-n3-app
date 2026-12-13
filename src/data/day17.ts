@@ -371,6 +371,7 @@ export const day17: Day = {
       example: 'そんなにたくさん[[{一度|いちど}に]]{覚|おぼ}えられない。',
       exampleKo: '그렇게 많이 한꺼번에 외울 수 없다.',
       readingDistractors: ['いちどうに', 'いっどに', 'ひとたびに'],
+      contextExclude: [842],
     },
     {
       id: 844, word: '次々に', ruby: '{次々|つぎつぎ}に', reading: 'つぎつぎに', meaning: '잇따라, 차례차례',

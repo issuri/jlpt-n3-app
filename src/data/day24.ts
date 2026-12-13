@@ -358,6 +358,7 @@ export const day24: Day = {
       tip: '急に보다 예고 없이 갑작스러운 느낌.',
       example: '{晴|は}れていたのに、[[いきなり]]{雨|あめ}が{降|ふ}り{出|だ}した。',
       exampleKo: '맑았는데 갑자기 비가 내리기 시작했다.',
+      contextExclude: [1196],
     },
     {
       id: 1193, word: 'ぎりぎり', ruby: 'ぎりぎり', reading: 'ぎりぎり', meaning: '아슬아슬하게',

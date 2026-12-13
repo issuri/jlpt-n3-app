@@ -291,6 +291,8 @@ export const day9: Day = {
       example: '{日本|にほん}の{夏|なつ}は[[{蒸|む}し{暑|あつ}い]]。',
       exampleKo: '일본의 여름은 무덥다.',
       readingDistractors: ['むしあたい', 'もしあつい', 'じょうあつい'],
+      contextExclude: [436, 435],
+      contextDistractors: [285, 186, 584],
     },
     {
       id: 435, word: '暖かい', ruby: '{暖|あたた}かい', reading: 'あたたかい', meaning: '(날씨가) 따뜻하다',
@@ -377,7 +379,8 @@ export const day9: Day = {
       tip: '정도가 점점 심해질 때. どんどん과 비슷해요.',
       example: '{夜|よる}になって、{雨|あめ}は[[ますます]]{強|つよ}くなった。',
       exampleKo: '밤이 되자 비는 더욱더 세졌다.',
-      contextExclude: [445],
+      contextExclude: [445, 446],
+      contextDistractors: [195, 645, 1493],
     },
     {
       id: 445, word: '再び', ruby: '{再|ふたた}び', reading: 'ふたたび', meaning: '다시, 재차',
@@ -386,6 +389,8 @@ export const day9: Day = {
       example: '{一度|いちど}{止|や}んだ{雨|あめ}が[[{再|ふたた}び]]{降|ふ}り{出|だ}した。',
       exampleKo: '한 번 그쳤던 비가 다시 내리기 시작했다.',
       readingDistractors: ['さいび', 'ふだたび', 'ふたび'],
+      contextExclude: [442, 446],
+      contextDistractors: [195, 645, 1493],
     },
     {
       id: 446, word: 'やがて', ruby: 'やがて', reading: 'やがて', meaning: '머지않아, 이윽고',

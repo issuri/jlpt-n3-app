@@ -403,6 +403,8 @@ export const day13: Day = {
       tip: '仕事のパートナー(사업 파트너), 인생의 반려자에도 써요.',
       example: 'ダンスの[[パートナー]]を{探|さが}している。',
       exampleKo: '댄스 파트너를 찾고 있다.',
+      contextExclude: [648, 649],
+      contextDistractors: [197, 298, 1249],
     },
     {
       id: 648, word: 'メンバー', ruby: 'メンバー', reading: 'メンバー', meaning: '멤버, 구성원',
@@ -417,6 +419,8 @@ export const day13: Day = {
       tip: 'リーダーに選ばれる(리더로 뽑히다).',
       example: '{彼女|かのじょ}はグループの[[リーダー]]に{選|えら}ばれた。',
       exampleKo: '그녀는 그룹의 리더로 뽑혔다.',
+      contextExclude: [648],
+      contextDistractors: [197, 298, 1249],
     },
     {
       id: 650, word: 'プライベート', ruby: 'プライベート', reading: 'プライベート', meaning: '사적인 일, 개인 생활',

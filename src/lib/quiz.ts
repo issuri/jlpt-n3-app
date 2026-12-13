@@ -36,6 +36,10 @@ export function shuffle<T>(arr: readonly T[]): T[] {
   return a
 }
 
+/** '(꽃이) 지다, 흩어지다' → ['지다', '흩어지다'] */
+export const meaningParts = (m: string) =>
+  m.replace(/\(.*?\)/g, '').split(/[,·/]/).map((x) => x.trim()).filter(Boolean)
+
 const canReading = (w: Word) => !!w.readingDistractors
 
 /**
@@ -74,11 +78,13 @@ export function buildQuestion(w: Word, type: QType): Question {
   }
   // meaning (기본값)
   const correct = { text: w.meaning, jp: false }
-  const seen = new Set([w.meaning])
+  // 뜻 조각(쉼표로 나뉜 말)이 하나라도 겹치면 정답이 두 개처럼 보이므로 오답에서 뺍니다.
+  const used = new Set(meaningParts(w.meaning))
   const wrong: Option[] = []
   for (const x of pickDistractorWords(w)) {
-    if (seen.has(x.meaning)) continue
-    seen.add(x.meaning)
+    const parts = meaningParts(x.meaning)
+    if (parts.some((p) => used.has(p))) continue
+    parts.forEach((p) => used.add(p))
     wrong.push({ text: x.meaning, jp: false })
     if (wrong.length === 3) break
   }

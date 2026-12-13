@@ -170,7 +170,7 @@ export const day7: Day = {
       example: '{橋|はし}を[[{渡|わた}る]]と、{右|みぎ}に{駅|えき}が{見|み}えます。',
       exampleKo: '다리를 건너면 오른쪽에 역이 보입니다.',
       readingDistractors: ['とる', 'わだる', 'わたす'],
-      contextExclude: [321],
+      contextExclude: [321, 332],
     },
     {
       id: 320, word: '戻る', ruby: '{戻|もど}る', reading: 'もどる', meaning: '되돌아가다(오다)',
@@ -197,7 +197,7 @@ export const day7: Day = {
       example: '{事故|じこ}で{電車|でんしゃ}が[[{止|と}まる]]ことがある。',
       exampleKo: '사고로 전철이 멈추는 경우가 있다.',
       readingDistractors: ['しまる', 'どまる', 'とめる'],
-      contextExclude: [324],
+      contextExclude: [324, 325],
     },
     {
       id: 323, word: '泊まる', ruby: '{泊|と}まる', reading: 'とまる', meaning: '묵다, 숙박하다',
@@ -307,6 +307,7 @@ export const day7: Day = {
       example: '{駅前|えきまえ}はいつも[[{騒|さわ}がしい]]。',
       exampleKo: '역 앞은 늘 시끄럽다.',
       readingDistractors: ['そうがしい', 'さわかしい', 'さわがわしい'],
+      contextExclude: [333],
     },
     {
       id: 336, word: '眩しい', ruby: '{眩|まぶ}しい', reading: 'まぶしい', meaning: '눈부시다',

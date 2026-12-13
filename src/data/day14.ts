@@ -362,7 +362,8 @@ export const day14: Day = {
       tip: '목적 없이 한가롭게 걷는 모습.',
       example: '{休|やす}みの{日|ひ}は{街|まち}を[[ぶらぶら]]{歩|ある}くのが{好|す}きだ。',
       exampleKo: '쉬는 날에는 거리를 어슬렁어슬렁 걷는 걸 좋아한다.',
-      contextExclude: [693],
+      contextExclude: [693, 694],
+      contextDistractors: [695, 696, 1343],
     },
     {
       id: 693, word: 'うろうろ', ruby: 'うろうろ', reading: 'うろうろ', meaning: '서성서성, 우왕좌왕',

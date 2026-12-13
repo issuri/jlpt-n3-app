@@ -415,6 +415,8 @@ export const day5: Day = {
       tip: 'ストレスが溜まる(쌓이다), ストレス解消(해소).',
       example: '{仕事|しごと}の[[ストレス]]で{眠|ねむ}れない。',
       exampleKo: '일 스트레스로 잠을 못 잔다.',
+      contextExclude: [248],
+      contextDistractors: [197, 298, 1249],
     },
     {
       id: 248, word: 'ショック', ruby: 'ショック', reading: 'ショック', meaning: '충격, 쇼크',

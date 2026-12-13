@@ -414,6 +414,8 @@ export const day22: Day = {
       tip: 'ベテランの先生(베테랑 선생님) ↔ 新人(신인).',
       example: '{彼|かれ}はこの{仕事|しごと}を{三十年|さんじゅうねん}している[[ベテラン]]だ。',
       exampleKo: '그는 이 일을 30년 해 온 베테랑이다.',
+      contextExclude: [1098],
+      contextDistractors: [197, 298, 1249],
     },
     {
       id: 1100, word: 'ボーナス', ruby: 'ボーナス', reading: 'ボーナス', meaning: '보너스, 상여금',

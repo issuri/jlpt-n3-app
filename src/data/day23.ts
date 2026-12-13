@@ -375,7 +375,8 @@ export const day23: Day = {
       tip: '많아 봐야. 精々로도 써요.',
       example: '{急|いそ}いでも、{駅|えき}まで[[せいぜい]]{五分|ごふん}{早|はや}く{着|つ}くだけだ。',
       exampleKo: '서둘러도 역까지 기껏해야 5분 일찍 도착할 뿐이다.',
-      contextExclude: [1143],
+      contextExclude: [1143, 1145],
+      contextDistractors: [645, 195, 1493],
     },
     {
       id: 1145, word: 'たった', ruby: 'たった', reading: 'たった', meaning: '단, 겨우',
@@ -383,6 +384,7 @@ export const day23: Day = {
       tip: '수량이 적음을 강조. たった一人(단 한 명).',
       example: '{財布|さいふ}の{中|なか}には[[たった]]{百円|ひゃくえん}しかない。',
       exampleKo: '지갑 안에는 겨우 100엔밖에 없다.',
+      contextExclude: [1144],
     },
     {
       id: 1146, word: 'さらに', ruby: 'さらに', reading: 'さらに', meaning: '더욱, 게다가',

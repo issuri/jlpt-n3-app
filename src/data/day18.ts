@@ -278,8 +278,8 @@ export const day18: Day = {
       id: 883, word: '決まる', ruby: '{決|き}まる', reading: 'きまる', meaning: '정해지다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '타동사는 決める(정하다).',
-      example: '{来年|らいねん}の{旅行先|りょこうさき}がなかなか[[{決|き}まる]]ことはなかった。',
-      exampleKo: '내년 여행지가 좀처럼 정해지지 않았다.',
+      example: '{明日|あした}の{会議|かいぎ}で、{新|あたら}しい{社長|しゃちょう}が[[{決|き}まる]]。',
+      exampleKo: '내일 회의에서 새 사장이 정해진다.',
       readingDistractors: ['けつまる', 'きめる', 'ぎまる'],
     },
     // ── い형용사 ──────────────────────────────────────────
@@ -360,7 +360,8 @@ export const day18: Day = {
       example: 'この{空|そら}だと、[[{恐|おそ}らく]]{明日|あした}は{雨|あめ}だろう。',
       exampleKo: '이 하늘을 보니 아마 내일은 비가 오겠지.',
       readingDistractors: ['きょうらく', 'こわらく', 'おそろく'],
-      contextExclude: [894],
+      contextExclude: [894, 895],
+      contextDistractors: [195, 645, 1493],
     },
     {
       id: 893, word: 'まさか', ruby: 'まさか', reading: 'まさか', meaning: '설마',

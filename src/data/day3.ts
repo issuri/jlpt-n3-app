@@ -190,7 +190,7 @@ export const day3: Day = {
       example: '{友|とも}だちに{引|ひ}っ{越|こ}しの{手伝|てつだ}いを[[{頼|たの}む]]。',
       exampleKo: '친구에게 이사 도움을 부탁한다.',
       readingDistractors: ['らいむ', 'たよむ', 'たのぶ'],
-      contextExclude: [120],
+      contextExclude: [120, 122],
     },
     {
       id: 122, word: '断る', ruby: '{断|ことわ}る', reading: 'ことわる', meaning: '거절하다',
@@ -299,9 +299,9 @@ export const day3: Day = {
       tip: '같은 한자를 からい로 읽으면 "맵다". 문맥으로 구분해요.',
       example: '{毎朝|まいあさ}{五時|ごじ}に{起|お}きるのは[[{辛|つら}い]]。',
       exampleKo: '매일 아침 5시에 일어나는 것은 힘들다.',
-      contextDistractors: [133, 135, 86],
       readingDistractors: ['しんい', 'つろい', 'づらい'],
-      contextExclude: [136, 137],
+      contextExclude: [136, 137, 135, 133],
+      contextDistractors: [86, 34, 285],
     },
     {
       id: 135, word: '偉い', ruby: '{偉|えら}い', reading: 'えらい', meaning: '훌륭하다, 지위가 높다',
@@ -310,6 +310,7 @@ export const day3: Day = {
       example: '{会社|かいしゃ}で{一番|いちばん}[[{偉|えら}い]]{人|ひと}は{社長|しゃちょう}だ。',
       exampleKo: '회사에서 가장 높은 사람은 사장이다.',
       readingDistractors: ['いらい', 'えれい', 'おらい'],
+      contextExclude: [133],
     },
     {
       id: 136, word: '面倒くさい', ruby: '{面倒|めんどう}くさい', reading: 'めんどうくさい', meaning: '귀찮다',

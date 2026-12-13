@@ -384,7 +384,8 @@ export const day21: Day = {
       example: '{大事|だいじ}な{話|はなし}があるので、[[{至急|しきゅう}]]{連絡|れんらく}してください。',
       exampleKo: '중요한 이야기가 있으니 급히 연락 주세요.',
       readingDistractors: ['しいきゅう', 'じきゅう', 'しきゅ'],
-      contextExclude: [1046],
+      contextExclude: [1046, 1044],
+      contextDistractors: [195, 645, 592],
     },
     {
       id: 1046, word: '直ちに', ruby: '{直|ただ}ちに', reading: 'ただちに', meaning: '즉시, 곧바로',

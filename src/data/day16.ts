@@ -196,9 +196,10 @@ export const day16: Day = {
       id: 773, word: '黙る', ruby: '{黙|だま}る', reading: 'だまる', meaning: '입을 다물다',
       pos: '동사 / 자동사', posGroup: 'verb',
       tip: '黙って聞く(잠자코 듣다).',
-      example: '{何|なに}を{聞|き}かれても、{彼|かれ}は[[{黙|だま}る]]ばかりだった。',
-      exampleKo: '무엇을 물어도 그는 입을 다물기만 했다.',
+      example: '{都合|つごう}が{悪|わる}くなると、{彼|かれ}はすぐ[[{黙|だま}る]]。',
+      exampleKo: '불리해지면 그는 금방 입을 다문다.',
       readingDistractors: ['もくる', 'たまる', 'だまう'],
+      contextExclude: [782, 778, 774],
     },
     {
       id: 774, word: '叫ぶ', ruby: '{叫|さけ}ぶ', reading: 'さけぶ', meaning: '외치다, 소리 지르다',
@@ -240,6 +241,7 @@ export const day16: Day = {
       example: '{親|おや}に{叱|しか}られても、すぐ[[{言|い}い{返|かえ}す]]のはよくない。',
       exampleKo: '부모님께 혼나도 바로 말대꾸하는 것은 좋지 않다.',
       readingDistractors: ['いいがえす', 'げんかえす', 'いいかやす'],
+      contextExclude: [782],
     },
     {
       id: 779, word: '聞き返す', ruby: '{聞|き}き{返|かえ}す', reading: 'ききかえす', meaning: '되묻다',

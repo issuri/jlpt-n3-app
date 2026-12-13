@@ -285,6 +285,7 @@ export const day1: Day = {
       example: '{父|ちち}は{時間|じかん}にとても[[{厳|きび}しい]]。',
       exampleKo: '아버지는 시간에 아주 엄격하다.',
       readingDistractors: ['げんしい', 'きぴしい', 'けびしい'],
+      contextExclude: [29],
     },
     {
       id: 33, word: '怖い', ruby: '{怖|こわ}い', reading: 'こわい', meaning: '무섭다',
@@ -362,7 +363,7 @@ export const day1: Day = {
       tip: '부정형과 함께면 "좀처럼 ~않다", 긍정형이면 "꽤, 상당히".',
       example: 'バスが[[なかなか]]{来|こ}ない。',
       exampleKo: '버스가 좀처럼 오지 않는다.',
-      contextExclude: [40],
+      contextExclude: [40, 43],
     },
     {
       id: 42, word: 'しっかり', ruby: 'しっかり', reading: 'しっかり', meaning: '단단히, 착실히',

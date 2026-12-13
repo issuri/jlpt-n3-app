@@ -259,6 +259,7 @@ export const day27: Day = {
       example: '{大雨|おおあめ}のあとは、{川|かわ}の{水|みず}が{茶色|ちゃいろ}く[[{濁|にご}る]]。',
       exampleKo: '큰비 뒤에는 강물이 갈색으로 탁해진다.',
       readingDistractors: ['だくる', 'にこる', 'にごす'],
+      contextExclude: [1329],
     },
     {
       id: 1331, word: '澄む', ruby: '{澄|す}む', reading: 'すむ', meaning: '맑아지다',

@@ -399,6 +399,8 @@ export const day30: Day = {
       tip: 'ネクタイを締める(넥타이를 매다).',
       example: '{面接|めんせつ}のために{新|あたら}しい[[ネクタイ]]を{買|か}った。',
       exampleKo: '면접을 위해 새 넥타이를 샀다.',
+      contextExclude: [1498, 1500],
+      contextDistractors: [197, 298, 1249],
     },
     {
       id: 1498, word: 'スーツ', ruby: 'スーツ', reading: 'スーツ', meaning: '정장, 양복',
@@ -406,6 +408,8 @@ export const day30: Day = {
       tip: '上下そろいの服.',
       example: '{入社式|にゅうしゃしき}には{黒|くろ}い[[スーツ]]を{着|き}ていく。',
       exampleKo: '입사식에는 검은 정장을 입고 간다.',
+      contextExclude: [1500],
+      contextDistractors: [197, 298, 1399],
     },
     {
       id: 1499, word: 'ファッション', ruby: 'ファッション', reading: 'ファッション', meaning: '패션',
