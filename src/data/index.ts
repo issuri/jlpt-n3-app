@@ -38,6 +38,7 @@ import { day36 } from './day36'
 import { day37 } from './day37'
 import { day38 } from './day38'
 import { day39 } from './day39'
+import { day40 } from './day40'
 
 /** 전체 코스 길이 (40일 × 50단어 = 2,000단어) */
 export const COURSE_DAYS = 40
@@ -49,7 +50,7 @@ export const COURSE_DAYS = 40
  * 3) `npm run check:data` 로 중복·표기 오류를 검사하세요.
  */
 export const DAYS: Day[] = [
-  day1, day2, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day27, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39,
+  day1, day2, day3, day4, day5, day6, day7, day8, day9, day10, day11, day12, day13, day14, day15, day16, day17, day18, day19, day20, day21, day22, day23, day24, day25, day26, day27, day28, day29, day30, day31, day32, day33, day34, day35, day36, day37, day38, day39, day40,
 ]
 
 export const ALL_WORDS: Word[] = DAYS.flatMap((d) => d.words)

@@ -53,9 +53,11 @@ export function CourseMap({ store, current, onSelect }: { store: Store; current:
         <li className="flex items-center gap-1.5">
           <span className="h-3 w-3 rounded bg-ai-soft ring-1 ring-ai/20" /> 도전 중
         </li>
-        <li className="flex items-center gap-1.5">
-          <span className="h-3 w-3 rounded border border-dashed border-line" /> 준비 중
-        </li>
+        {available.size < COURSE_DAYS && (
+          <li className="flex items-center gap-1.5">
+            <span className="h-3 w-3 rounded border border-dashed border-line" /> 준비 중
+          </li>
+        )}
       </ul>
     </section>
   )
