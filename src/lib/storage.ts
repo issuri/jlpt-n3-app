@@ -61,3 +61,8 @@ export function useStore() {
   const update = useCallback((fn: (s: Store) => Store) => setStore((s) => fn(structuredClone(s))), [])
   return [store, update, setStore] as const
 }
+
+/** 50문제 세트를 끝까지 풀고 최고 정답률이 80% 이상이면 그 Day는 통과 */
+export function isPassed(rec?: DayRecord): boolean {
+  return !!rec?.completed && rec.best >= 80
+}

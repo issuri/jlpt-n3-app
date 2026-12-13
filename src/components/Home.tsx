@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import type { Day } from '../data'
-import { isStore, type Store } from '../lib/storage'
+import { isPassed, isStore, type Store } from '../lib/storage'
 import { CourseMap } from './CourseMap'
 import { Button, Card } from './ui'
 
@@ -96,8 +96,8 @@ export function Home({
           </div>
         </dl>
         {rec?.completed && (
-          <p className="border-t border-line bg-ok-soft px-5 py-2.5 text-center text-[13.5px] font-semibold text-ok">
-            50문제 전체 세트를 완주했어요
+          <p className={`border-t border-line px-5 py-2.5 text-center text-[13.5px] font-semibold ${isPassed(rec) ? 'bg-ok-soft text-ok' : 'bg-ai-soft text-ai-deep'}`}>
+            {isPassed(rec) ? '통과했어요. 50문제 정답률 80% 이상' : '50문제를 끝까지 풀었어요. 정답률 80% 이상이면 통과예요'}
           </p>
         )}
       </Card>
