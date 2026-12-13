@@ -27,7 +27,7 @@ export function Quiz({ label, questions, onAnswer, onFinish, onExit }: QuizProps
   const total = questions.length
   const score = picks.reduce<number>((n, p, i) => n + (p !== null && p === questions[i].answer ? 1 : 0), 0)
   const isLast = index === total - 1
-  // 읽기 문제에서는 대상 단어의 후리가나가 곧 정답이므로 힌트를 끕니다.
+  // 읽기 문제에서는 대상 단어의 히라가나가 곧 정답이므로 힌트를 끕니다.
   const targetFuriLocked = q.type === 'reading'
 
   const choose = useCallback(
@@ -142,7 +142,7 @@ export function Quiz({ label, questions, onAnswer, onFinish, onExit }: QuizProps
             </p>
           )}
           {targetFuriLocked && furi && (
-            <p className="mt-1 text-center text-[12.5px] text-faint">읽기 문제에서는 정답 단어의 후리가나를 숨겨요.</p>
+            <p className="mt-1 text-center text-[12.5px] text-faint">읽기 문제에서는 정답 단어의 히라가나를 숨겨요.</p>
           )}
         </div>
       </section>

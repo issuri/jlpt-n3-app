@@ -23,7 +23,7 @@ export function Card({ children, className = '' }: { children: ReactNode; classN
   return <section className={`rounded-2xl bg-card ring-1 ring-line ${className}`}>{children}</section>
 }
 
-/** 후리가나 힌트 스위치 */
+/** 히라가나 힌트 스위치 */
 export function FuriganaSwitch({
   on,
   onChange,
@@ -43,13 +43,13 @@ export function FuriganaSwitch({
       title={note}
     >
       <span>
-        후리가나 <span className="hidden sm:inline text-faint">(F)</span>
+        히라가나 <span className="hidden sm:inline text-faint">(F)</span>
       </span>
       <button
         type="button"
         role="switch"
         aria-checked={on}
-        aria-label="후리가나 힌트 보기"
+        aria-label="히라가나 힌트 보기"
         disabled={disabled}
         onClick={() => onChange(!on)}
         className={`relative h-7 w-12 rounded-full transition-colors ${on ? 'bg-ai' : 'bg-paper-deep ring-1 ring-line'}`}
