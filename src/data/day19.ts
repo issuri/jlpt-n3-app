@@ -182,9 +182,10 @@ export const day19: Day = {
       id: 921, word: '変える', ruby: '{変|か}える', reading: 'かえる', meaning: '바꾸다',
       pos: '동사 / 타동사', posGroup: 'verb',
       tip: '자동사는 変わる(바뀌다). 替える(교체하다)와 구별.',
-      example: '{気分|きぶん}を{変|か}えるために、{髪型|かみがた}を[[{変|か}える]]ことにした。',
-      exampleKo: '기분 전환을 위해 머리 모양을 바꾸기로 했다.',
+      example: '{気分転換|きぶんてんかん}に、{髪型|かみがた}を[[{変|か}える]]ことにした。',
+      exampleKo: '기분 전환으로 머리 모양을 바꾸기로 했다.',
       readingDistractors: ['へんえる', 'かわる', 'がえる'],
+      contextExclude: [933],
     },
     {
       id: 922, word: '増す', ruby: '{増|ま}す', reading: 'ます', meaning: '늘다, 더해지다',
