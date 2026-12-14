@@ -63,9 +63,9 @@ export function Home({
     <div className="space-y-4">
       <CourseMap store={store} current={day.day} onSelect={onSelectDay} />
 
-      {/* 선택한 Day: 50단어 지도 */}
+      {/* 선택한 Day: 제목과 기록 요약 */}
       <Card className="overflow-hidden">
-        <div className="flex flex-wrap items-start justify-between gap-3 px-5 pt-5 sm:px-7 sm:pt-6">
+        <div className="flex flex-wrap items-start justify-between gap-3 px-5 pt-5 pb-5 sm:px-7 sm:pt-6">
           <div>
             <h1 className="text-[28px] font-extrabold leading-tight tracking-tight text-ai-deep sm:text-[32px]">
               Day {day.day}
@@ -75,14 +75,6 @@ export function Home({
             </p>
           </div>
         </div>
-
-        <ul className="mt-4 flex flex-wrap gap-x-3.5 gap-y-1 px-5 pb-5 font-jp text-[17px] leading-[1.9] sm:px-7" aria-label="이번 회차 단어">
-          {day.words.map((w) => (
-            <li key={w.id} className={store.wrong[w.id] ? 'font-bold text-ng' : 'text-ink/35'}>
-              {kana ? w.reading : w.word}
-            </li>
-          ))}
-        </ul>
 
         <dl className="grid grid-cols-3 border-t border-line text-center">
           <div className="px-2 py-3.5">
@@ -95,7 +87,7 @@ export function Home({
           </div>
           <div className="px-2 py-3.5">
             <dt className="text-[12.5px] text-mute">헷갈린 단어</dt>
-            <dd className={`mt-0.5 text-[19px] font-bold tabular-nums ${dayWrong ? 'text-ng' : ''}`}>{dayWrong}개</dd>
+            <dd className={`mt-0.5 text-[19px] font-bold tabular-nums ${dayWrong ? 'text-ng' : 'text-faint'}`}>{dayWrong}개</dd>
           </div>
         </dl>
         {rec?.completed && (
