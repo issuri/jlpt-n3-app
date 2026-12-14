@@ -133,11 +133,6 @@ export function Home({
             </span>
           </button>
         </div>
-        {kana && (
-          <p className="mt-3 rounded-lg bg-ai-soft px-3 py-2 text-[13px] leading-relaxed text-ai-deep">
-            '한자 읽기' 문제는 쉬어 가요. 단어 카드와 오답노트도 히라가나로 보이고, 카드 뒷면과 해설에는 한자를 함께 보여줘요.
-          </p>
-        )}
       </Card>
 
       {/* 퀴즈 시작 */}
