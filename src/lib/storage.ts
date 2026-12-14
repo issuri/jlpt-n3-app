@@ -18,7 +18,12 @@ export interface Store {
   version: 1
   days: Record<number, DayRecord>
   wrong: Record<number, WrongRecord>
-  settings: { count: 10 | 20 | 50; day: number }
+  settings: {
+    count: 10 | 20 | 50
+    day: number
+    /** 히라가나만 보기: 한자 대신 읽기로 표시하고 한자 읽기 문제는 빼요 */
+    kana: boolean
+  }
 }
 
 const KEY = 'n3-daily50:v1'
@@ -27,7 +32,7 @@ export const emptyStore = (): Store => ({
   version: 1,
   days: {},
   wrong: {},
-  settings: { count: 50, day: 1 },
+  settings: { count: 50, day: 1, kana: false },
 })
 
 export function isStore(x: unknown): x is Store {

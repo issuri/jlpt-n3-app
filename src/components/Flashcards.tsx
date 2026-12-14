@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Word } from '../data'
-import { Ruby } from '../lib/furigana'
+import { Ruby, useKanaMode } from '../lib/furigana'
 import { shuffle } from '../lib/quiz'
 import { WordDetail } from './WordDetail'
 import { Button } from './ui'
@@ -24,6 +24,7 @@ export function Flashcards({
   const [i, setI] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const touch = useRef<{ x: number; y: number } | null>(null)
+  const kana = useKanaMode()
 
   useEffect(() => {
     setI(0)
@@ -127,7 +128,7 @@ export function Flashcards({
               <p className="furi-off font-jp text-[44px] font-bold leading-[1.6] sm:text-[52px]">
                 <Ruby src={w.ruby} />
               </p>
-              <p className="mt-6 text-[13.5px] text-faint">탭해서 읽기와 뜻 보기</p>
+              <p className="mt-6 text-[13.5px] text-faint">{kana ? '탭해서 뜻 보기' : '탭해서 읽기와 뜻 보기'}</p>
             </div>
           </div>
         ) : (

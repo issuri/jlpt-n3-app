@@ -47,6 +47,12 @@
   }
 }
 
+/* 일본어는 단어 사이 띄어쓰기가 없어서 keep-all이면 히라가나 문장이 줄바꿈되지 않아요 */
+.font-jp {
+  word-break: normal;
+  line-break: strict;
+}
+
 /* 후리가나: 공간은 항상 확보해 두고 보이기만 토글해서 글자가 흔들리지 않게 */
 ruby {
   ruby-position: over;

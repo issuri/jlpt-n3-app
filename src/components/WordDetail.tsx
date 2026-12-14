@@ -1,10 +1,11 @@
 import type { Word } from '../data'
-import { Ruby, Sentence } from '../lib/furigana'
+import { Ruby, Sentence, useKanaMode } from '../lib/furigana'
 import { PosTag } from './ui'
 
 /** 해설 카드 내용: 읽기 · 뜻 · 품사/뉘앙스 · 예문 */
 export function WordDetail({ w, showWord = true }: { w: Word; showWord?: boolean }) {
   const hasKanji = w.ruby.includes('{')
+  const kana = useKanaMode()
   return (
     <div className="space-y-4">
       {showWord && (
@@ -19,8 +20,9 @@ export function WordDetail({ w, showWord = true }: { w: Word; showWord?: boolean
       <dl className="grid grid-cols-[4.5rem_1fr] gap-x-3 gap-y-2.5 text-[15px] leading-relaxed">
         {hasKanji && (
           <>
-            <dt className="text-mute">읽기</dt>
-            <dd className="font-jp text-[17px] font-bold text-ai-deep">{w.reading}</dd>
+            {/* 히라가나만 보기에서는 읽기가 이미 보이므로 한자 표기를 대신 보여줘요 */}
+            <dt className="text-mute">{kana ? '한자' : '읽기'}</dt>
+            <dd className="font-jp text-[17px] font-bold text-ai-deep">{kana ? w.word : w.reading}</dd>
           </>
         )}
         {!showWord && (
