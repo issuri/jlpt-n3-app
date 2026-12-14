@@ -81,7 +81,7 @@ export function WrongNotes({
                     <span className="flex-1 text-[14.5px] leading-snug">
                       {w.meaning}
                       <span className="mt-0.5 block text-[12.5px] text-faint">
-                        Day {dayOfWord(w.id)}, {r.count}번 틀림
+                        Day {dayOfWord(w.id)}, {r.count > 0 ? `${r.count}번 틀림` : '단어 카드에서 담음'}
                       </span>
                     </span>
                     <svg

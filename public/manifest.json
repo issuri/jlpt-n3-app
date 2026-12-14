@@ -1,7 +1,7 @@
 {
   "name": "N3 단어 50 - 하루 50단어 JLPT N3",
   "short_name": "N3 단어",
-  "description": "하루 50단어씩 JLPT N3 어휘를 외우는 퀴즈·단어카드 학습 앱",
+  "description": "하루 50단어씩 JLPT N3 어휘를 외우는 퀴즈·단어 카드 학습 앱",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
