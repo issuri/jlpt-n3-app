@@ -90,6 +90,8 @@ export function buildQuestion(w: Word, type: QType, opts: QuizOptions = {}): Que
   const used = new Set(meaningParts(w.meaning))
   const wrong: Option[] = []
   for (const x of pickDistractorWords(w)) {
+    // 히라가나만 보기에서는 읽기가 같은 단어(止まる/泊まる 등)의 뜻도 정답처럼 보이므로 빼요
+    if (opts.kana && x.reading === w.reading) continue
     const parts = meaningParts(x.meaning)
     if (parts.some((p) => used.has(p))) continue
     parts.forEach((p) => used.add(p))
