@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Ruby, Sentence } from '../lib/furigana'
+import { Ruby, Sentence, useKanaMode } from '../lib/furigana'
 import { QTYPE_LABEL, QTYPE_PROMPT, type Question } from '../lib/quiz'
 import { WordDetail } from './WordDetail'
 import { Button, FuriganaSwitch } from './ui'
@@ -18,6 +18,7 @@ export function Quiz({ label, questions, onAnswer, onFinish, onExit }: QuizProps
   const [index, setIndex] = useState(0)
   const [picks, setPicks] = useState<(number | null)[]>(() => questions.map(() => null))
   const [furi, setFuri] = useState(false)
+  const kana = useKanaMode()
   const topRef = useRef<HTMLDivElement>(null)
   const nextRef = useRef<HTMLButtonElement>(null)
 
@@ -123,7 +124,12 @@ export function Quiz({ label, questions, onAnswer, onFinish, onExit }: QuizProps
             <span className="font-jp text-[15px] text-faint">問{index + 1}</span>
             <span className="rounded-md bg-ai-soft px-2 py-0.5">{QTYPE_LABEL[q.type]}</span>
           </span>
-          <FuriganaSwitch on={furi} onChange={setFuri} />
+          {kana ? (
+            // 히라가나만 보기에서는 가릴 한자가 없으므로 힌트 스위치 대신 모드 표시
+            <span className="mr-1 rounded-full bg-ai-soft px-2.5 py-1 text-[12px] font-bold text-ai-deep">히라가나만 보기</span>
+          ) : (
+            <FuriganaSwitch on={furi} onChange={setFuri} />
+          )}
         </div>
 
         <div className="px-5 pb-6 pt-5 sm:px-8 sm:pb-8">

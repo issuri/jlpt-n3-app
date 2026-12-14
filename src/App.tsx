@@ -2,6 +2,7 @@ import { useCallback, useMemo, useState } from 'react'
 import { DAYS, getWord, type Word } from './data'
 import { buildQuiz, rebuild, type Question } from './lib/quiz'
 import { emptyStore, useStore } from './lib/storage'
+import { KanaContext } from './lib/furigana'
 import { Flashcards } from './components/Flashcards'
 import { Home } from './components/Home'
 import { Quiz } from './components/Quiz'
@@ -39,12 +40,13 @@ export default function App() {
 
   const day = DAYS.find((d) => d.day === store.settings.day) ?? DAYS[0]
   const wrongCount = Object.keys(store.wrong).length
+  const kana = !!store.settings.kana
 
   const start = useCallback((mode: Mode, source: Word[], count: number, label: string, dayNo: number) => {
     if (source.length === 0) return
-    setSession({ mode, day: dayNo, label, source, count, questions: buildQuiz(source, count), key: Date.now() })
+    setSession({ mode, day: dayNo, label, source, count, questions: buildQuiz(source, count, { kana }), key: Date.now() })
     window.scrollTo({ top: 0 })
-  }, [])
+  }, [kana])
 
   const startDay = () => start('day', day.words, store.settings.count, `Day ${day.day}`, day.day)
   const startWrong = () => {
@@ -109,6 +111,7 @@ export default function App() {
   // ── 퀴즈 / 결과 화면 (탭 바 숨김) ──
   if (session && !session.picks) {
     return (
+      <KanaContext.Provider value={kana}>
       <Quiz
         key={session.key}
         label={session.label}
@@ -117,11 +120,13 @@ export default function App() {
         onFinish={onFinish}
         onExit={() => setSession(null)}
       />
+      </KanaContext.Provider>
     )
   }
   if (session?.picks) {
     const wrongQs = session.questions.filter((q, i) => q.answer !== session.picks![i])
     return (
+      <KanaContext.Provider value={kana}>
       <Result
         label={session.label}
         questions={session.questions}
@@ -131,7 +136,7 @@ export default function App() {
           setSession({
             ...session,
             label: session.label.replace(/ \(다시 풀기\)$/, '') + ' (다시 풀기)',
-            questions: rebuild(wrongQs),
+            questions: rebuild(wrongQs, { kana }),
             retry: true,
             picks: undefined,
             key: Date.now(),
@@ -151,11 +156,13 @@ export default function App() {
           })
         }
       />
+      </KanaContext.Provider>
     )
   }
 
   // ── 탭 화면 ──
   return (
+    <KanaContext.Provider value={kana}>
     <div className="min-h-dvh pb-[calc(env(safe-area-inset-bottom)+76px)] sm:pb-12">
       <header className="pt-safe sm:sticky sm:top-0 sm:z-20 sm:border-b sm:border-line sm:bg-paper/90 sm:backdrop-blur">
         <div className="mx-auto flex h-14 max-w-2xl items-center justify-between px-4 sm:h-16 sm:px-6">
@@ -193,6 +200,7 @@ export default function App() {
             store={store}
             onSelectDay={(n) => update((s) => ({ ...s, settings: { ...s.settings, day: n } }))}
             onCount={(c) => update((s) => ({ ...s, settings: { ...s.settings, count: c } }))}
+            onKana={(v) => update((s) => ({ ...s, settings: { ...s.settings, kana: v } }))}
             onStart={startDay}
             onCards={() => setTab('cards')}
             onNotes={() => setTab('notes')}
@@ -276,5 +284,6 @@ export default function App() {
         </div>
       </nav>
     </div>
+    </KanaContext.Provider>
   )
 }

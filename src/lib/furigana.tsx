@@ -1,4 +1,4 @@
-import { Fragment, type ReactNode } from 'react'
+import { createContext, Fragment, useContext, type ReactNode } from 'react'
 
 type Seg = { kind: 'text'; text: string } | { kind: 'ruby'; base: string; rt: string }
 
@@ -20,8 +20,20 @@ export function parseRuby(src: string): Seg[] {
 /** 후리가나 표기를 제거한 순수 텍스트 */
 export const plain = (src: string) => src.replace(/\{([^|}]+)\|[^}]+\}/g, '$1').replace(/\[\[|\]\]/g, '')
 
+/**
+ * '히라가나만 보기' 모드. 켜면 루비 표기의 한자 대신 읽기(히라가나)만 렌더링합니다.
+ * (한자 위 작은 글씨로 읽기를 띄우는 히라가나 힌트와는 별개)
+ */
+export const KanaContext = createContext(false)
+export const useKanaMode = () => useContext(KanaContext)
+
+/** 루비 표기를 읽기만 남긴 문자열로 (`{会議|かいぎ}の` → `かいぎの`) */
+export const kanaOnly = (src: string) => src.replace(/\{[^|}]+\|([^}]+)\}/g, '$1')
+
 /** 루비 문자열 렌더링. rt는 항상 렌더링하고, 숨김 여부는 상위 .furi-off 클래스로 제어합니다. */
 export function Ruby({ src }: { src: string }) {
+  const kana = useKanaMode()
+  if (kana) return <>{kanaOnly(src)}</>
   return (
     <>
       {parseRuby(src).map((s, i) =>

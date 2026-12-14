@@ -11,6 +11,7 @@ export function Home({
   store,
   onSelectDay,
   onCount,
+  onKana,
   onStart,
   onCards,
   onNotes,
@@ -21,6 +22,7 @@ export function Home({
   store: Store
   onSelectDay: (day: number) => void
   onCount: (c: 10 | 20 | 50) => void
+  onKana: (v: boolean) => void
   onStart: () => void
   onCards: () => void
   onNotes: () => void
@@ -29,6 +31,7 @@ export function Home({
 }) {
   const rec = store.days[day.day]
   const count = store.settings.count
+  const kana = !!store.settings.kana
   const wrongCount = Object.keys(store.wrong).length
   const dayWrong = day.words.filter((w) => store.wrong[w.id]).length
   const fileRef = useRef<HTMLInputElement>(null)
@@ -76,7 +79,7 @@ export function Home({
         <ul className="mt-4 flex flex-wrap gap-x-3.5 gap-y-1 px-5 pb-5 font-jp text-[17px] leading-[1.9] sm:px-7" aria-label="이번 회차 단어">
           {day.words.map((w) => (
             <li key={w.id} className={store.wrong[w.id] ? 'font-bold text-ng' : 'text-ink/35'}>
-              {w.word}
+              {kana ? w.reading : w.word}
             </li>
           ))}
         </ul>
@@ -102,10 +105,49 @@ export function Home({
         )}
       </Card>
 
+      {/* 표시 설정 */}
+      <Card className="px-5 py-4 sm:px-7">
+        <div className="flex items-center justify-between gap-4">
+          <div>
+            <h2 id="kana-label" className="text-[15.5px] font-bold">
+              히라가나만 보기
+            </h2>
+            <p className="mt-1 text-[13.5px] leading-relaxed text-mute">
+              한자 대신 읽기(히라가나)로 보여줘요. 한자를 아직 못 읽을 때 뜻부터 외우기 좋아요.
+            </p>
+          </div>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={kana}
+            aria-labelledby="kana-label"
+            onClick={() => onKana(!kana)}
+            className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${kana ? 'bg-ai' : 'bg-paper-deep ring-1 ring-line'}`}
+          >
+            <span
+              className={`absolute top-1 left-1 grid h-5 w-5 place-items-center rounded-full bg-white font-jp text-[11px] leading-none text-ai shadow transition-transform ${
+                kana ? 'translate-x-5' : ''
+              }`}
+            >
+              あ
+            </span>
+          </button>
+        </div>
+        {kana && (
+          <p className="mt-3 rounded-lg bg-ai-soft px-3 py-2 text-[13px] leading-relaxed text-ai-deep">
+            '한자 읽기' 문제는 쉬어 가요. 단어 카드와 오답노트도 히라가나로 보이고, 카드 뒷면과 해설에는 한자를 함께 보여줘요.
+          </p>
+        )}
+      </Card>
+
       {/* 퀴즈 시작 */}
       <Card className="px-5 py-5 sm:px-7">
         <h2 className="text-[16px] font-bold">퀴즈 풀기</h2>
-        <p className="mt-1 text-[14px] text-mute">한자 읽기, 단어 뜻, 문맥 빈칸 문제가 고르게 섞여 나와요.</p>
+        <p className="mt-1 text-[14px] text-mute">
+          {kana
+            ? '단어 뜻, 문맥 빈칸 문제가 섞여 나와요. (히라가나만 보기라서 한자 읽기 문제는 빠져요)'
+            : '한자 읽기, 단어 뜻, 문맥 빈칸 문제가 고르게 섞여 나와요.'}
+        </p>
         <div role="radiogroup" aria-label="문항 수" className="mt-4 grid grid-cols-3 gap-1 rounded-xl bg-paper p-1">
           {COUNTS.map((c) => (
             <button

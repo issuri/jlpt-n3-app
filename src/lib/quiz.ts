@@ -63,7 +63,13 @@ function withAnswer(correct: Option, wrong: Option[]): Pick<Question, 'options' 
   return { options, answer: options.indexOf(correct) }
 }
 
-export function buildQuestion(w: Word, type: QType): Question {
+export interface QuizOptions {
+  /** 히라가나만 보기: 한자 읽기 문제를 빼고, 읽기가 같아 구별이 안 되는 보기를 걸러요 */
+  kana?: boolean
+}
+
+export function buildQuestion(w: Word, type: QType, opts: QuizOptions = {}): Question {
+  if (opts.kana && type === 'reading') type = 'meaning'
   if (type === 'reading' && w.readingDistractors) {
     const correct = { text: w.reading, jp: true }
     return { word: w, type, ...withAnswer(correct, w.readingDistractors.map((t) => ({ text: t, jp: true }))) }
@@ -73,6 +79,8 @@ export function buildQuestion(w: Word, type: QType): Question {
     const fixed = (w.contextDistractors ?? []).map(getWord).filter((x): x is Word => !!x)
     const wrong = (fixed.length === 3 ? fixed : pickDistractorWords(w, w.contextExclude))
       .filter((x) => x.word !== w.word)
+      // 히라가나만 보기에서는 읽기가 같은 보기가 똑같아 보이므로 하나만 남겨요
+      .filter((x, i, arr) => !opts.kana || (x.reading !== w.reading && arr.findIndex((y) => y.reading === x.reading) === i))
       .map((x) => ({ text: x.ruby, jp: true }))
     return { word: w, type, ...withAnswer(correct, wrong) }
   }
@@ -92,22 +100,23 @@ export function buildQuestion(w: Word, type: QType): Question {
 }
 
 /** 세 유형이 고르게 섞이도록 단어마다 유형을 배정해 문제를 만듭니다. */
-export function buildQuiz(words: Word[], count: number): Question[] {
+export function buildQuiz(words: Word[], count: number, opts: QuizOptions = {}): Question[] {
   const picked = shuffle(words).slice(0, count)
   const tally: Record<QType, number> = { reading: 0, meaning: 0, context: 0 }
   // 읽기 문제가 안 되는 단어(가나·카타카나)를 먼저 배정해야 전체 균형이 맞습니다.
   const order = [...picked].sort((a, b) => Number(canReading(a)) - Number(canReading(b)))
   const typeOf = new Map<number, QType>()
   for (const w of order) {
-    const allowed: QType[] = canReading(w) ? ['reading', 'meaning', 'context'] : ['meaning', 'context']
+    const allowed: QType[] = canReading(w) && !opts.kana ? ['reading', 'meaning', 'context'] : ['meaning', 'context']
     const min = Math.min(...allowed.map((t) => tally[t]))
     const candidates = allowed.filter((t) => tally[t] === min)
     const t = candidates[Math.floor(Math.random() * candidates.length)]
     tally[t]++
     typeOf.set(w.id, t)
   }
-  return picked.map((w) => buildQuestion(w, typeOf.get(w.id)!))
+  return picked.map((w) => buildQuestion(w, typeOf.get(w.id)!, opts))
 }
 
 /** 같은 유형으로 보기만 다시 섞어 재출제 */
-export const rebuild = (qs: Question[]) => shuffle(qs).map((q) => buildQuestion(q.word, q.type))
+export const rebuild = (qs: Question[], opts: QuizOptions = {}) =>
+  shuffle(qs).map((q) => buildQuestion(q.word, q.type, opts))
